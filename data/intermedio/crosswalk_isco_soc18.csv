@@ -1,0 +1,1255 @@
+isco4,soc10,soc18,metodo,n18,observed_exposure,title
+0110,55-1011,NA,sin_dato,0,NA,NA
+0110,55-1012,NA,sin_dato,0,NA,NA
+0110,55-1013,NA,sin_dato,0,NA,NA
+0110,55-1014,NA,sin_dato,0,NA,NA
+0110,55-1015,NA,sin_dato,0,NA,NA
+0110,55-1016,NA,sin_dato,0,NA,NA
+0110,55-1017,NA,sin_dato,0,NA,NA
+0110,55-1019,NA,sin_dato,0,NA,NA
+0210,55-2011,NA,sin_dato,0,NA,NA
+0210,55-2012,NA,sin_dato,0,NA,NA
+0210,55-2013,NA,sin_dato,0,NA,NA
+0310,55-3011,NA,sin_dato,0,NA,NA
+0310,55-3012,NA,sin_dato,0,NA,NA
+0310,55-3013,NA,sin_dato,0,NA,NA
+0310,55-3014,NA,sin_dato,0,NA,NA
+0310,55-3015,NA,sin_dato,0,NA,NA
+0310,55-3016,NA,sin_dato,0,NA,NA
+0310,55-3017,NA,sin_dato,0,NA,NA
+0310,55-3018,NA,sin_dato,0,NA,NA
+0310,55-3019,NA,sin_dato,0,NA,NA
+1111,11-1031,11-1031,identico,1,0,Legislators
+1112,11-1011,11-1011,identico,1,0.0333,Chief Executives
+1112,11-1021,11-1021,identico,1,0.1378,General and Operations Managers
+1112,11-9161,11-9161,identico,1,0,Emergency Management Directors
+1113,11-1011,11-1011,identico,1,0.0333,Chief Executives
+1113,11-1031,11-1031,identico,1,0,Legislators
+1114,11-1021,11-1021,identico,1,0.1378,General and Operations Managers
+1114,11-2031,11-2032,grupo_amplio,1,0.2315,Public Relations Managers
+1114,11-9199,11-9199,identico,1,0.0686,"Managers, All Other"
+1120,11-1011,11-1011,identico,1,0.0333,Chief Executives
+1120,11-1021,11-1021,identico,1,0.1378,General and Operations Managers
+1211,11-3031,11-3031,identico,1,0.3907,Financial Managers
+1212,11-3111,11-3111,identico,1,0,Compensation and Benefits Managers
+1212,11-3121,11-3121,identico,1,0,Human Resources Managers
+1212,11-3131,11-3131,identico,1,0.3777,Training and Development Managers
+1213,11-9199,11-9199,identico,1,0.0686,"Managers, All Other"
+1219,11-2031,11-2032,grupo_amplio,1,0.2315,Public Relations Managers
+1219,11-3011,11-3012,manual,2,0,Administrative Services Managers
+1219,11-3011,11-3013,manual,2,0.1345,Facilities Managers
+1219,11-3061,11-3061,manual,1,0.2004,Purchasing Managers
+1219,11-9061,NA,sin_dato,0,NA,NA
+1219,11-9131,11-9131,identico,1,0,Postmasters and Mail Superintendents
+1219,11-9199,11-9199,identico,1,0.0686,"Managers, All Other"
+1221,11-2021,11-2021,identico,1,0.3195,Marketing Managers
+1221,11-2022,11-2022,identico,1,0.0433,Sales Managers
+1222,11-2011,11-2011,identico,1,0.1731,Advertising and Promotions Managers
+1222,11-2031,11-2032,grupo_amplio,1,0.2315,Public Relations Managers
+1223,11-9041,11-9041,identico,1,0.0306,Architectural and Engineering Managers
+1223,11-9121,11-9121,identico,1,0.0613,Natural Sciences Managers
+1311,11-9013,11-9013,identico,1,0,"Farmers, Ranchers, and Other Agricultural Managers"
+1312,11-9013,11-9013,identico,1,0,"Farmers, Ranchers, and Other Agricultural Managers"
+1321,11-3051,11-3051,identico,1,0.0132,Industrial Production Managers
+1322,11-9199,11-9199,identico,1,0.0686,"Managers, All Other"
+1323,11-9021,11-9021,identico,1,0.1186,Construction Managers
+1324,11-3071,11-3071,identico,1,0.0956,"Transportation, Storage, and Distribution Managers"
+1330,11-3021,11-3021,identico,1,0.1559,Computer and Information Systems Managers
+1341,11-9031,11-9031,manual,1,0.0395,"Education and Childcare Administrators, Preschool and Daycare"
+1342,11-9111,11-9111,identico,1,0.0659,Medical and Health Services Managers
+1343,11-1021,11-1021,identico,1,0.1378,General and Operations Managers
+1343,11-9111,11-9111,identico,1,0.0659,Medical and Health Services Managers
+1344,11-9151,11-9151,identico,1,0.1808,Social and Community Service Managers
+1345,11-9032,11-9032,identico,1,0.0525,"Education Administrators, Kindergarten through Secondary"
+1345,11-9033,11-9033,identico,1,0.0644,"Education Administrators, Postsecondary"
+1345,11-9039,11-9033,manual,1,0.0644,"Education Administrators, Postsecondary"
+1346,11-1021,11-1021,identico,1,0.1378,General and Operations Managers
+1346,11-3031,11-3031,identico,1,0.3907,Financial Managers
+1349,11-9199,11-9199,identico,1,0.0686,"Managers, All Other"
+1411,11-9081,11-9081,identico,1,0.1215,Lodging Managers
+1412,11-9051,11-9051,identico,1,0,Food Service Managers
+1420,11-1021,11-1021,identico,1,0.1378,General and Operations Managers
+1431,11-9071,11-9071,identico,1,0,Gambling Managers
+1431,11-9199,11-9199,identico,1,0.0686,"Managers, All Other"
+1439,11-9199,11-9199,identico,1,0.0686,"Managers, All Other"
+2111,19-2011,19-2011,identico,1,0.3849,Astronomers
+2111,19-2012,19-2012,identico,1,0.2727,Physicists
+2111,19-2099,19-2099,manual,1,0.0379,"Physical Scientists, All Other"
+2112,19-2021,19-2021,identico,1,0.038,Atmospheric and Space Scientists
+2112,19-2099,19-2099,manual,1,0.0379,"Physical Scientists, All Other"
+2113,19-2031,19-2031,identico,1,0.2614,Chemists
+2113,19-2032,19-2032,identico,1,0.1843,Materials Scientists
+2113,19-2099,19-2099,manual,1,0.0379,"Physical Scientists, All Other"
+2114,19-2042,19-2042,identico,1,0.043,"Geoscientists, Except Hydrologists and Geographers"
+2114,19-2043,19-2043,identico,1,0.0748,Hydrologists
+2114,19-2099,19-2099,manual,1,0.0379,"Physical Scientists, All Other"
+2120,15-2011,15-2011,identico,1,0.053900000000000003,Actuaries
+2120,15-2021,15-2021,identico,1,0.4241,Mathematicians
+2120,15-2031,15-2031,identico,1,0.4288,Operations Research Analysts
+2120,15-2041,15-2041,identico,1,0.2107,Statisticians
+2120,19-3022,19-3022,identico,1,0.4316,Survey Researchers
+2131,19-1011,19-1011,identico,1,0,Animal Scientists
+2131,19-1012,19-1012,identico,1,0,Food Scientists and Technologists
+2131,19-1013,19-1013,identico,1,0.0513,Soil and Plant Scientists
+2131,19-1021,19-1021,identico,1,0.0756,Biochemists and Biophysicists
+2131,19-1022,19-1022,identico,1,0.0969,Microbiologists
+2131,19-1023,19-1023,identico,1,0.0606,Zoologists and Wildlife Biologists
+2131,19-1029,19-1029,identico,1,0.2452,"Biological Scientists, All Other"
+2131,19-1041,19-1041,identico,1,0,Epidemiologists
+2131,19-1042,19-1042,identico,1,0.0381,"Medical Scientists, Except Epidemiologists"
+2131,19-1099,19-1029,manual,1,0.2452,"Biological Scientists, All Other"
+2132,19-1013,19-1013,identico,1,0.0513,Soil and Plant Scientists
+2132,19-1032,19-1032,identico,1,0,Foresters
+2132,25-9021,25-9021,identico,1,0,Farm and Home Management Educators
+2133,19-1031,19-1031,identico,1,0,Conservation Scientists
+2133,19-2041,19-2041,identico,1,0.0548,"Environmental Scientists and Specialists, Including Health"
+2141,17-2112,17-2112,identico,1,0.0367,Industrial Engineers
+2142,17-2051,17-2051,identico,1,0.0081,Civil Engineers
+2143,17-2081,17-2081,identico,1,0.0358,Environmental Engineers
+2144,17-2011,17-2011,identico,1,0.0753,Aerospace Engineers
+2144,17-2021,17-2021,identico,1,0,Agricultural Engineers
+2144,17-2121,17-2121,identico,1,0.0358,Marine Engineers and Naval Architects
+2144,17-2141,17-2141,identico,1,0.0813,Mechanical Engineers
+2145,17-2041,17-2041,identico,1,0,Chemical Engineers
+2146,17-2131,17-2131,identico,1,0,Materials Engineers
+2146,17-2151,17-2151,identico,1,0,"Mining and Geological Engineers, Including Mining Safety Engineers"
+2146,17-2171,17-2171,identico,1,0,Petroleum Engineers
+2146,19-2032,19-2032,identico,1,0.1843,Materials Scientists
+2149,17-2031,17-2031,identico,1,0.1328,Bioengineers and Biomedical Engineers
+2149,17-2111,17-2111,identico,1,0,"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors"
+2149,17-2131,17-2131,identico,1,0,Materials Engineers
+2149,17-2161,17-2161,identico,1,0,Nuclear Engineers
+2149,17-2199,17-2199,identico,1,0.0659,"Engineers, All Other"
+2151,17-2071,17-2071,identico,1,0.059,Electrical Engineers
+2152,17-2061,17-2061,identico,1,0.1453,Computer Hardware Engineers
+2152,17-2072,17-2072,identico,1,0.0999,"Electronics Engineers, Except Computer"
+2153,17-2072,17-2072,identico,1,0.0999,"Electronics Engineers, Except Computer"
+2161,17-1011,17-1011,identico,1,0.0784,"Architects, Except Landscape and Naval"
+2162,17-1012,17-1012,identico,1,0,Landscape Architects
+2163,27-1021,27-1021,identico,1,0.0437,Commercial and Industrial Designers
+2163,27-1022,27-1022,identico,1,0.0568,Fashion Designers
+2163,27-1029,27-1027,manual,1,0,Set and Exhibit Designers
+2164,19-3051,19-3051,identico,1,0.0959,Urban and Regional Planners
+2165,17-1021,17-1021,identico,1,0.08,Cartographers and Photogrammetrists
+2165,17-1022,17-1022,identico,1,0.0022,Surveyors
+2166,27-1014,27-1014,identico,1,0.3571,Special Effects Artists and Animators
+2166,27-1024,27-1024,identico,1,0.3672,Graphic Designers
+2211,29-1062,29-1215,manual,1,0,Family Medicine Physicians
+2211,29-1063,29-1216,manual,1,0.084,General Internal Medicine Physicians
+2211,29-1065,29-1221,manual,1,0,"Pediatricians, General"
+2211,29-1069,29-1229,manual,6,0.0297,"Physicians, All Other"
+2211,29-1069,29-1213,manual,6,0,Dermatologists
+2211,29-1069,29-1217,manual,6,0,Neurologists
+2211,29-1069,29-1222,manual,6,0.1577,"Physicians, Pathologists"
+2211,29-1069,29-1224,manual,6,0.199,Radiologists
+2211,29-1069,29-1241,manual,6,0,"Ophthalmologists, Except Pediatric"
+2212,29-1061,29-1211,manual,1,0,Anesthesiologists
+2212,29-1064,29-1218,manual,1,0.0685,Obstetricians and Gynecologists
+2212,29-1066,29-1223,manual,1,0,Psychiatrists
+2212,29-1067,29-1242,manual,2,0,"Orthopedic Surgeons, Except Pediatric"
+2212,29-1067,29-1243,manual,2,0,Pediatric Surgeons
+2212,29-1069,29-1229,manual,6,0.0297,"Physicians, All Other"
+2212,29-1069,29-1213,manual,6,0,Dermatologists
+2212,29-1069,29-1217,manual,6,0,Neurologists
+2212,29-1069,29-1222,manual,6,0.1577,"Physicians, Pathologists"
+2212,29-1069,29-1224,manual,6,0.199,Radiologists
+2212,29-1069,29-1241,manual,6,0,"Ophthalmologists, Except Pediatric"
+2221,29-1141,29-1141,identico,1,0.0595,Registered Nurses
+2221,29-1151,29-1151,identico,1,0,Nurse Anesthetists
+2221,29-1171,29-1171,identico,1,0.0944,Nurse Practitioners
+2222,29-1161,29-1161,identico,1,0.052,Nurse Midwives
+2230,29-1199,29-1299,manual,2,0.0222,"Healthcare Diagnosing or Treating Practitioners, All Other"
+2230,29-1199,29-1291,manual,2,0,Acupuncturists
+2240,29-1071,29-1071,identico,1,0,Physician Assistants
+2250,29-1131,29-1131,identico,1,0.0926,Veterinarians
+2261,29-1021,29-1021,identico,1,0.0309,"Dentists, General"
+2261,29-1022,29-1022,identico,1,0,Oral and Maxillofacial Surgeons
+2261,29-1023,29-1023,identico,1,0,Orthodontists
+2261,29-1024,29-1024,identico,1,0,Prosthodontists
+2261,29-1029,29-1021,grupo_amplio,4,0.0309,"Dentists, General"
+2261,29-1029,29-1022,grupo_amplio,4,0,Oral and Maxillofacial Surgeons
+2261,29-1029,29-1023,grupo_amplio,4,0,Orthodontists
+2261,29-1029,29-1024,grupo_amplio,4,0,Prosthodontists
+2262,29-1051,29-1051,identico,1,0.0896,Pharmacists
+2263,21-1091,21-1091,manual,1,0.1376,Health Education Specialists
+2263,29-9011,NA,sin_dato,0,NA,NA
+2264,29-1123,29-1123,identico,1,0.0174,Physical Therapists
+2264,29-1128,29-1128,identico,1,0,Exercise Physiologists
+2265,29-1031,29-1031,identico,1,0.1328,Dietitians and Nutritionists
+2266,29-1127,29-1127,identico,1,0,Speech-Language Pathologists
+2266,29-1181,29-1181,identico,1,0,Audiologists
+2267,29-1041,29-1041,identico,1,0,Optometrists
+2269,29-1011,29-1011,identico,1,0,Chiropractors
+2269,29-1081,29-1081,identico,1,0,Podiatrists
+2269,29-1122,29-1122,identico,1,0.008,Occupational Therapists
+2269,29-1125,29-1125,identico,1,0,Recreational Therapists
+2269,29-1129,29-1129,identico,1,0.0402,"Therapists, All Other"
+2269,29-1199,29-1299,manual,2,0.0222,"Healthcare Diagnosing or Treating Practitioners, All Other"
+2269,29-1199,29-1291,manual,2,0,Acupuncturists
+2269,29-9092,29-9092,identico,1,0.0123,Genetic Counselors
+2310,25-1011,25-1011,identico,1,0.3072,"Business Teachers, Postsecondary"
+2310,25-1021,25-1021,identico,1,0.2414,"Computer Science Teachers, Postsecondary"
+2310,25-1022,25-1022,identico,1,0.4305,"Mathematical Science Teachers, Postsecondary"
+2310,25-1031,25-1031,identico,1,0,"Architecture Teachers, Postsecondary"
+2310,25-1032,25-1032,identico,1,0.3589,"Engineering Teachers, Postsecondary"
+2310,25-1041,25-1041,identico,1,0,"Agricultural Sciences Teachers, Postsecondary"
+2310,25-1042,25-1042,identico,1,0.2914,"Biological Science Teachers, Postsecondary"
+2310,25-1043,25-1043,identico,1,0.0206,"Forestry and Conservation Science Teachers, Postsecondary"
+2310,25-1051,25-1051,identico,1,0.0396,"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary"
+2310,25-1052,25-1052,identico,1,0.2185,"Chemistry Teachers, Postsecondary"
+2310,25-1053,25-1053,identico,1,0.0232,"Environmental Science Teachers, Postsecondary"
+2310,25-1054,25-1054,identico,1,0,"Physics Teachers, Postsecondary"
+2310,25-1061,25-1061,identico,1,0.0236,"Anthropology and Archeology Teachers, Postsecondary"
+2310,25-1062,25-1062,identico,1,0,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary"
+2310,25-1063,25-1063,identico,1,0,"Economics Teachers, Postsecondary"
+2310,25-1064,25-1064,identico,1,0,"Geography Teachers, Postsecondary"
+2310,25-1065,25-1065,identico,1,0,"Political Science Teachers, Postsecondary"
+2310,25-1066,25-1066,identico,1,0.3219,"Psychology Teachers, Postsecondary"
+2310,25-1067,25-1067,identico,1,0,"Sociology Teachers, Postsecondary"
+2310,25-1069,25-1061,grupo_amplio,7,0.0236,"Anthropology and Archeology Teachers, Postsecondary"
+2310,25-1069,25-1062,grupo_amplio,7,0,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary"
+2310,25-1069,25-1063,grupo_amplio,7,0,"Economics Teachers, Postsecondary"
+2310,25-1069,25-1064,grupo_amplio,7,0,"Geography Teachers, Postsecondary"
+2310,25-1069,25-1065,grupo_amplio,7,0,"Political Science Teachers, Postsecondary"
+2310,25-1069,25-1066,grupo_amplio,7,0.3219,"Psychology Teachers, Postsecondary"
+2310,25-1069,25-1067,grupo_amplio,7,0,"Sociology Teachers, Postsecondary"
+2310,25-1071,25-1071,identico,1,0.3045,"Health Specialties Teachers, Postsecondary"
+2310,25-1072,25-1072,identico,1,0.1909,"Nursing Instructors and Teachers, Postsecondary"
+2310,25-1081,25-1081,identico,1,0.2621,"Education Teachers, Postsecondary"
+2310,25-1082,25-1082,identico,1,0.018,"Library Science Teachers, Postsecondary"
+2310,25-1111,25-1111,identico,1,0,"Criminal Justice and Law Enforcement Teachers, Postsecondary"
+2310,25-1112,25-1112,identico,1,0,"Law Teachers, Postsecondary"
+2310,25-1113,25-1113,identico,1,0,"Social Work Teachers, Postsecondary"
+2310,25-1121,25-1121,identico,1,0.2142,"Art, Drama, and Music Teachers, Postsecondary"
+2310,25-1122,25-1122,identico,1,0.2111,"Communications Teachers, Postsecondary"
+2310,25-1123,25-1123,identico,1,0.3618,"English Language and Literature Teachers, Postsecondary"
+2310,25-1124,25-1124,identico,1,0.2403,"Foreign Language and Literature Teachers, Postsecondary"
+2310,25-1125,25-1125,identico,1,0.0994,"History Teachers, Postsecondary"
+2310,25-1126,25-1126,identico,1,0.2197,"Philosophy and Religion Teachers, Postsecondary"
+2310,25-1191,25-9044,manual,1,0.1002,"Teaching Assistants, Postsecondary"
+2310,25-1192,25-1192,identico,1,0,"Family and Consumer Sciences Teachers, Postsecondary"
+2310,25-1193,25-1193,identico,1,0.1138,"Recreation and Fitness Studies Teachers, Postsecondary"
+2310,25-1199,25-1192,grupo_amplio,3,0,"Family and Consumer Sciences Teachers, Postsecondary"
+2310,25-1199,25-1193,grupo_amplio,3,0.1138,"Recreation and Fitness Studies Teachers, Postsecondary"
+2310,25-1199,25-1194,grupo_amplio,3,0.1563,"Career/Technical Education Teachers, Postsecondary"
+2320,25-1194,25-1194,identico,1,0.1563,"Career/Technical Education Teachers, Postsecondary"
+2320,25-2023,25-2023,identico,1,0,"Career/Technical Education Teachers, Middle School"
+2320,25-2032,25-2032,identico,1,0,"Career/Technical Education Teachers, Secondary School"
+2330,25-2031,25-2031,identico,1,0.2901,"Secondary School Teachers, Except Special and Career/Technical Education"
+2341,25-2021,25-2021,identico,1,0.103,"Elementary School Teachers, Except Special Education"
+2341,25-2022,25-2022,identico,1,0.2972,"Middle School Teachers, Except Special and Career/Technical Education"
+2342,25-2011,25-2011,identico,1,0,"Preschool Teachers, Except Special Education"
+2342,25-2012,25-2012,identico,1,0,"Kindergarten Teachers, Except Special Education"
+2351,25-9031,25-9031,identico,1,0.3043,Instructional Coordinators
+2352,25-2051,25-2051,identico,1,0.0058,"Special Education Teachers, Preschool"
+2352,25-2052,25-2059,manual,1,0.0257,"Special Education Teachers, All Other"
+2352,25-2053,25-2057,manual,1,0.134,"Special Education Teachers, Middle School"
+2352,25-2054,25-2059,manual,1,0.0257,"Special Education Teachers, All Other"
+2352,25-2059,25-2059,manual,1,0.0257,"Special Education Teachers, All Other"
+2353,25-3011,25-3011,identico,1,0.0636,"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors"
+2353,25-3021,25-3021,identico,1,0.0662,Self-Enrichment Teachers
+2353,25-3099,NA,sin_dato,0,NA,NA
+2354,25-3021,25-3021,identico,1,0.0662,Self-Enrichment Teachers
+2355,25-3021,25-3021,identico,1,0.0662,Self-Enrichment Teachers
+2355,25-3099,NA,sin_dato,0,NA,NA
+2356,13-1151,13-1151,identico,1,0.2793,Training and Development Specialists
+2359,21-1012,21-1012,identico,1,0.1182,"Educational, Guidance, and Career Counselors and Advisors"
+2359,25-3099,NA,sin_dato,0,NA,NA
+2359,25-9099,NA,sin_dato,0,NA,NA
+2411,13-2011,13-2011,identico,1,0.3478,Accountants and Auditors
+2411,13-2031,13-2031,identico,1,0.0672,Budget Analysts
+2411,13-2082,13-2082,identico,1,0.1283,Tax Preparers
+2412,13-2051,13-2051,manual,1,0.5716,Financial and Investment Analysts
+2412,13-2052,13-2052,identico,1,0.3504,Personal Financial Advisors
+2413,13-2041,13-2041,identico,1,0.1685,Credit Analysts
+2413,13-2051,13-2051,manual,1,0.5716,Financial and Investment Analysts
+2413,13-2061,13-2061,identico,1,0.0428,Financial Examiners
+2421,13-1081,13-1081,identico,1,0.1571,Logisticians
+2421,13-1111,13-1111,identico,1,0.2435,Management Analysts
+2422,13-1199,13-1199,identico,1,0.1846,"Business Operations Specialists, All Other"
+2423,13-1071,13-1071,identico,1,0.4034,Human Resources Specialists
+2423,13-1075,13-1075,identico,1,0,Labor Relations Specialists
+2423,13-1141,13-1141,identico,1,0.0649,"Compensation, Benefits, and Job Analysis Specialists"
+2423,21-1012,21-1012,identico,1,0.1182,"Educational, Guidance, and Career Counselors and Advisors"
+2424,13-1151,13-1151,identico,1,0.2793,Training and Development Specialists
+2431,13-1161,13-1161,identico,1,0.6483,Market Research Analysts and Marketing Specialists
+2431,27-3043,27-3043,identico,1,0.2462,Writers and Authors
+2432,27-3031,27-3031,identico,1,0.453,Public Relations Specialists
+2433,41-1012,41-1012,identico,1,0.2295,First-Line Supervisors of Non-Retail Sales Workers
+2433,41-4011,41-4011,identico,1,0.2706,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products"
+2434,41-1012,41-1012,identico,1,0.2295,First-Line Supervisors of Non-Retail Sales Workers
+2434,41-4011,41-4011,identico,1,0.2706,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products"
+2434,41-9031,41-9031,identico,1,0.3224,Sales Engineers
+2511,15-1111,15-1221,manual,1,0.3404,Computer and Information Research Scientists
+2511,15-1121,15-1211,manual,1,0.2763,Computer Systems Analysts
+2512,15-1132,15-1252,manual,1,0.288,Software Developers
+2512,15-1133,15-1252,manual,1,0.288,Software Developers
+2513,15-1134,15-1254,manual,2,0.4802,Web Developers
+2513,15-1134,15-1255,manual,2,0.249,Web and Digital Interface Designers
+2514,15-1131,15-1251,manual,1,0.7451,Computer Programmers
+2519,15-1199,15-1253,manual,2,0.5195,Software Quality Assurance Analysts and Testers
+2519,15-1199,15-1299,manual,2,0.3106,"Computer Occupations, All Other"
+2521,15-1141,15-1242,manual,2,0.3315,Database Administrators
+2521,15-1141,15-1243,manual,2,0.5787,Database Architects
+2522,15-1142,15-1244,manual,1,0.3373,Network and Computer Systems Administrators
+2523,15-1143,15-1241,manual,1,0.1987,Computer Network Architects
+2529,15-1122,15-1212,manual,1,0.4859,Information Security Analysts
+2529,15-1199,15-1253,manual,2,0.5195,Software Quality Assurance Analysts and Testers
+2529,15-1199,15-1299,manual,2,0.3106,"Computer Occupations, All Other"
+2611,23-1011,23-1011,identico,1,0.1673,Lawyers
+2612,23-1021,23-1021,identico,1,0.3048,"Administrative Law Judges, Adjudicators, and Hearing Officers"
+2612,23-1023,23-1023,identico,1,0.3109,"Judges, Magistrate Judges, and Magistrates"
+2619,23-1022,23-1022,identico,1,0.2426,"Arbitrators, Mediators, and Conciliators"
+2621,25-4011,25-4011,identico,1,0.1348,Archivists
+2621,25-4012,25-4012,identico,1,0.4123,Curators
+2622,25-4021,25-4022,grupo_amplio,1,0.2032,Librarians and Media Collections Specialists
+2622,25-9011,NA,sin_dato,0,NA,NA
+2631,19-3011,19-3011,identico,1,0.2418,Economists
+2632,19-3041,19-3041,identico,1,0.3833,Sociologists
+2632,19-3091,19-3091,identico,1,0.1354,Anthropologists and Archeologists
+2632,19-3092,19-3092,identico,1,0.1096,Geographers
+2633,19-3093,19-3093,identico,1,0.028,Historians
+2633,19-3094,19-3094,identico,1,0.452,Political Scientists
+2633,19-3099,19-3099,identico,1,0.0327,"Social Scientists and Related Workers, All Other"
+2634,19-3031,19-3033,manual,3,0.0591,Clinical and Counseling Psychologists
+2634,19-3031,19-3034,manual,3,0.0467,School Psychologists
+2634,19-3031,19-3039,manual,3,0,"Psychologists, All Other"
+2634,19-3032,19-3032,identico,1,0.1577,Industrial-Organizational Psychologists
+2634,19-3039,19-3039,identico,1,0,"Psychologists, All Other"
+2635,21-1011,21-1012,grupo_amplio,3,0.1182,"Educational, Guidance, and Career Counselors and Advisors"
+2635,21-1011,21-1013,grupo_amplio,3,0,Marriage and Family Therapists
+2635,21-1011,21-1015,grupo_amplio,3,0,Rehabilitation Counselors
+2635,21-1013,21-1013,identico,1,0,Marriage and Family Therapists
+2635,21-1014,21-1012,grupo_amplio,3,0.1182,"Educational, Guidance, and Career Counselors and Advisors"
+2635,21-1014,21-1013,grupo_amplio,3,0,Marriage and Family Therapists
+2635,21-1014,21-1015,grupo_amplio,3,0,Rehabilitation Counselors
+2635,21-1015,21-1015,identico,1,0,Rehabilitation Counselors
+2635,21-1019,21-1012,grupo_amplio,3,0.1182,"Educational, Guidance, and Career Counselors and Advisors"
+2635,21-1019,21-1013,grupo_amplio,3,0,Marriage and Family Therapists
+2635,21-1019,21-1015,grupo_amplio,3,0,Rehabilitation Counselors
+2635,21-1021,21-1021,identico,1,0.0074,"Child, Family, and School Social Workers"
+2635,21-1022,21-1022,identico,1,0.0916,Healthcare Social Workers
+2635,21-1023,21-1023,identico,1,0,Mental Health and Substance Abuse Social Workers
+2635,21-1029,21-1021,grupo_amplio,3,0.0074,"Child, Family, and School Social Workers"
+2635,21-1029,21-1022,grupo_amplio,3,0.0916,Healthcare Social Workers
+2635,21-1029,21-1023,grupo_amplio,3,0,Mental Health and Substance Abuse Social Workers
+2635,21-1092,21-1092,identico,1,0,Probation Officers and Correctional Treatment Specialists
+2635,21-1099,21-1093,manual,1,0,Social and Human Service Assistants
+2636,21-2011,21-2011,identico,1,0.1116,Clergy
+2636,21-2021,21-2021,identico,1,0.153,"Directors, Religious Activities and Education"
+2641,27-3041,27-3041,identico,1,0.246,Editors
+2641,27-3042,27-3042,identico,1,0.4747,Technical Writers
+2641,27-3043,27-3043,identico,1,0.2462,Writers and Authors
+2642,27-3022,27-3023,manual,1,0.2098,"News Analysts, Reporters, and Journalists"
+2642,27-3041,27-3041,identico,1,0.246,Editors
+2643,19-3099,19-3099,identico,1,0.0327,"Social Scientists and Related Workers, All Other"
+2643,27-3091,27-3091,identico,1,0.4304,Interpreters and Translators
+2651,27-1012,27-1012,identico,1,0.053900000000000003,Craft Artists
+2651,27-1013,27-1013,identico,1,0.3565,"Fine Artists, Including Painters, Sculptors, and Illustrators"
+2652,27-2041,27-2041,identico,1,0.0368,Music Directors and Composers
+2652,27-2042,27-2042,identico,1,0,Musicians and Singers
+2653,27-2031,27-2031,identico,1,0,Dancers
+2653,27-2032,27-2032,identico,1,0.0801,Choreographers
+2654,27-1011,27-1011,identico,1,0.2098,Art Directors
+2654,27-2012,27-2012,identico,1,0.092,Producers and Directors
+2654,27-4032,27-4032,identico,1,0.2234,Film and Video Editors
+2655,27-2011,27-2011,identico,1,0.1011,Actors
+2656,27-3011,27-3011,identico,1,0.0634,Broadcast Announcers and Radio Disc Jockeys
+2656,27-3012,27-3011,grupo_amplio,1,0.0634,Broadcast Announcers and Radio Disc Jockeys
+2656,27-3021,27-3023,manual,1,0.2098,"News Analysts, Reporters, and Journalists"
+2659,27-2099,27-2011,manual,1,0.1011,Actors
+3111,19-4031,19-4031,identico,1,0.3148,Chemical Technicians
+3111,19-4041,19-4043,manual,1,0.229,"Geological Technicians, Except Hydrologic Technicians"
+3111,19-4099,19-4099,identico,1,0.0955,"Life, Physical, and Social Science Technicians, All Other"
+3112,17-3022,17-3022,identico,1,0.0776,Civil Engineering Technologists and Technicians
+3112,17-3031,17-3031,identico,1,0,Surveying and Mapping Technicians
+3112,33-1021,33-1021,identico,1,0,First-Line Supervisors of Firefighting and Prevention Workers
+3112,33-2021,33-2021,identico,1,0,Fire Inspectors and Investigators
+3112,47-4011,47-4011,identico,1,0.0481,Construction and Building Inspectors
+3113,17-3023,17-3023,identico,1,0.0202,Electrical and Electronic Engineering Technologists and Technicians
+3113,17-3024,17-3024,identico,1,0,Electro-Mechanical and Mechatronics Technologists and Technicians
+3114,17-3023,17-3023,identico,1,0.0202,Electrical and Electronic Engineering Technologists and Technicians
+3115,17-3021,17-3021,identico,1,0,Aerospace Engineering and Operations Technologists and Technicians
+3115,17-3024,17-3024,identico,1,0,Electro-Mechanical and Mechatronics Technologists and Technicians
+3115,17-3027,17-3027,identico,1,0.0683,Mechanical Engineering Technologists and Technicians
+3115,17-3029,17-3029,manual,1,0,"Engineering Technologists and Technicians, Except Drafters, All Other"
+3116,17-3029,17-3029,manual,1,0,"Engineering Technologists and Technicians, Except Drafters, All Other"
+3117,17-3029,17-3029,manual,1,0,"Engineering Technologists and Technicians, Except Drafters, All Other"
+3117,19-4041,19-4043,manual,1,0.229,"Geological Technicians, Except Hydrologic Technicians"
+3118,17-3011,17-3011,identico,1,0,Architectural and Civil Drafters
+3118,17-3012,17-3012,identico,1,0.0889,Electrical and Electronics Drafters
+3118,17-3013,17-3013,identico,1,0,Mechanical Drafters
+3118,17-3019,17-3011,grupo_amplio,3,0,Architectural and Civil Drafters
+3118,17-3019,17-3012,grupo_amplio,3,0.0889,Electrical and Electronics Drafters
+3118,17-3019,17-3013,grupo_amplio,3,0,Mechanical Drafters
+3118,27-1013,27-1013,identico,1,0.3565,"Fine Artists, Including Painters, Sculptors, and Illustrators"
+3119,17-3025,17-3025,identico,1,0.1029,Environmental Engineering Technologists and Technicians
+3119,17-3026,17-3026,identico,1,0,Industrial Engineering Technologists and Technicians
+3119,17-3029,17-3029,manual,1,0,"Engineering Technologists and Technicians, Except Drafters, All Other"
+3119,19-4051,19-4051,identico,1,0,Nuclear Technicians
+3119,19-4092,19-4092,identico,1,0,Forensic Science Technicians
+3119,19-4099,19-4099,identico,1,0.0955,"Life, Physical, and Social Science Technicians, All Other"
+3119,33-1021,33-1021,identico,1,0,First-Line Supervisors of Firefighting and Prevention Workers
+3119,33-2021,33-2021,identico,1,0,Fire Inspectors and Investigators
+3119,33-2022,33-2022,identico,1,0,Forest Fire Inspectors and Prevention Specialists
+3119,53-6041,53-6041,identico,1,0,Traffic Technicians
+3121,47-1011,47-1011,identico,1,0.0296,First-Line Supervisors of Construction Trades and Extraction Workers
+3122,51-1011,51-1011,manual,1,0,First-Line Supervisors of Production and Operating Workers
+3123,47-1011,47-1011,identico,1,0.0296,First-Line Supervisors of Construction Trades and Extraction Workers
+3131,51-1011,51-1011,manual,1,0,First-Line Supervisors of Production and Operating Workers
+3131,51-8011,51-8011,identico,1,0,Nuclear Power Reactor Operators
+3131,51-8012,51-8012,identico,1,0,Power Distributors and Dispatchers
+3131,51-8013,51-8013,identico,1,0.0257,Power Plant Operators
+3132,51-1011,51-1011,manual,1,0,First-Line Supervisors of Production and Operating Workers
+3132,51-8031,51-8031,identico,1,0,Water and Wastewater Treatment Plant and System Operators
+3132,51-8099,51-8099,identico,1,0,"Plant and System Operators, All Other"
+3132,53-7072,53-7072,identico,1,0,"Pump Operators, Except Wellhead Pumpers"
+3133,51-8091,51-8091,identico,1,0,Chemical Plant and System Operators
+3134,51-8092,51-8092,identico,1,0.0723,Gas Plant Operators
+3134,51-8093,51-8093,identico,1,0.0405,"Petroleum Pump System Operators, Refinery Operators, and Gaugers"
+3134,53-7071,53-7071,identico,1,0,Gas Compressor and Gas Pumping Station Operators
+3134,53-7072,53-7072,identico,1,0,"Pump Operators, Except Wellhead Pumpers"
+3135,51-4051,51-4051,identico,1,0,Metal-Refining Furnace Operators and Tenders
+3139,51-4012,51-9162,manual,1,0.1207,Computer Numerically Controlled Tool Programmers
+3141,19-4021,19-4021,identico,1,0.0599,Biological Technicians
+3141,19-4091,19-4042,manual,1,0.1444,"Environmental Science and Protection Technicians, Including Health"
+3142,19-4011,19-4012,manual,1,0.0058,Agricultural Technicians
+3143,19-4093,19-4092,grupo_amplio,2,0,Forensic Science Technicians
+3143,19-4093,19-4099,grupo_amplio,2,0.0955,"Life, Physical, and Social Science Technicians, All Other"
+3151,53-1031,NA,sin_dato,0,NA,NA
+3151,53-2022,53-2022,identico,1,0.0476,Airfield Operations Specialists
+3151,53-5031,53-5031,identico,1,0,Ship Engineers
+3152,53-1031,NA,sin_dato,0,NA,NA
+3152,53-2022,53-2022,identico,1,0.0476,Airfield Operations Specialists
+3152,53-5021,53-5021,identico,1,0,"Captains, Mates, and Pilots of Water Vessels"
+3153,53-1031,NA,sin_dato,0,NA,NA
+3153,53-2011,53-2011,identico,1,0,"Airline Pilots, Copilots, and Flight Engineers"
+3153,53-2012,53-2012,identico,1,0,Commercial Pilots
+3153,53-2022,53-2022,identico,1,0.0476,Airfield Operations Specialists
+3154,53-1031,NA,sin_dato,0,NA,NA
+3154,53-2021,53-2021,identico,1,0,Air Traffic Controllers
+3154,53-2022,53-2022,identico,1,0.0476,Airfield Operations Specialists
+3155,17-3023,17-3023,identico,1,0.0202,Electrical and Electronic Engineering Technologists and Technicians
+3155,53-2022,53-2022,identico,1,0.0476,Airfield Operations Specialists
+3211,29-1124,29-1124,identico,1,0,Radiation Therapists
+3211,29-2032,29-2032,identico,1,0,Diagnostic Medical Sonographers
+3211,29-2033,29-2033,identico,1,0.0513,Nuclear Medicine Technologists
+3211,29-2034,29-2034,identico,1,0,Radiologic Technologists and Technicians
+3211,29-2035,29-2035,identico,1,0.039,Magnetic Resonance Imaging Technologists
+3212,29-2011,NA,sin_dato,0,NA,NA
+3212,29-2012,NA,sin_dato,0,NA,NA
+3213,29-2052,29-2052,identico,1,0.0735,Pharmacy Technicians
+3214,29-2091,29-2091,identico,1,0,Orthotists and Prosthetists
+3214,29-2092,29-2092,identico,1,0,Hearing Aid Specialists
+3214,51-9081,51-9081,identico,1,0,Dental Laboratory Technicians
+3214,51-9082,51-9082,identico,1,0,Medical Appliance Technicians
+3221,29-2061,29-2061,identico,1,0,Licensed Practical and Licensed Vocational Nurses
+3222,29-9099,29-9099,identico,1,0,"Healthcare Practitioners and Technical Workers, All Other"
+3230,29-9099,29-9099,identico,1,0,"Healthcare Practitioners and Technical Workers, All Other"
+3240,29-2056,29-2056,identico,1,0,Veterinary Technologists and Technicians
+3240,31-9096,31-9096,identico,1,0.0179,Veterinary Assistants and Laboratory Animal Caretakers
+3251,29-2021,NA,sin_dato,0,NA,NA
+3251,31-9091,31-9091,identico,1,0,Dental Assistants
+3252,29-2071,29-2072,manual,2,0.6674,Medical Records Specialists
+3252,29-2071,29-9021,manual,2,0.3063,Health Information Technologists and Medical Registrars
+3253,21-1094,21-1094,identico,1,0,Community Health Workers
+3254,29-2081,29-2081,identico,1,0,"Opticians, Dispensing"
+3255,29-1199,29-1299,manual,2,0.0222,"Healthcare Diagnosing or Treating Practitioners, All Other"
+3255,29-1199,29-1291,manual,2,0,Acupuncturists
+3255,31-2021,31-2021,identico,1,0,Physical Therapist Assistants
+3255,31-9011,31-9011,identico,1,0,Massage Therapists
+3256,29-2057,29-2057,identico,1,0,Ophthalmic Medical Technicians
+3256,31-9092,31-9092,identico,1,0.0476,Medical Assistants
+3257,29-9012,NA,sin_dato,0,NA,NA
+3257,45-2011,45-2011,identico,1,0,Agricultural Inspectors
+3257,53-1031,NA,sin_dato,0,NA,NA
+3257,53-6051,53-6051,identico,1,0,Transportation Inspectors
+3258,29-2041,29-2042,grupo_amplio,2,0,Emergency Medical Technicians
+3258,29-2041,29-2043,grupo_amplio,2,0,Paramedics
+3259,29-1126,29-1126,identico,1,0,Respiratory Therapists
+3259,29-2031,29-2031,identico,1,0,Cardiovascular Technologists and Technicians
+3259,29-2051,29-2051,identico,1,0.2446,Dietetic Technicians
+3259,29-2053,29-2053,identico,1,0,Psychiatric Technicians
+3259,29-2054,29-2051,grupo_amplio,6,0.2446,Dietetic Technicians
+3259,29-2054,29-2052,grupo_amplio,6,0.0735,Pharmacy Technicians
+3259,29-2054,29-2053,grupo_amplio,6,0,Psychiatric Technicians
+3259,29-2054,29-2055,grupo_amplio,6,0,Surgical Technologists
+3259,29-2054,29-2056,grupo_amplio,6,0,Veterinary Technologists and Technicians
+3259,29-2054,29-2057,grupo_amplio,6,0,Ophthalmic Medical Technicians
+3259,29-2099,29-2099,identico,1,0.0445,"Health Technologists and Technicians, All Other"
+3259,29-9099,29-9099,identico,1,0,"Healthcare Practitioners and Technical Workers, All Other"
+3259,31-2011,31-2011,identico,1,0,Occupational Therapy Assistants
+3259,31-9099,31-9099,identico,1,0,"Healthcare Support Workers, All Other"
+3311,41-1012,41-1012,identico,1,0.2295,First-Line Supervisors of Non-Retail Sales Workers
+3311,41-3031,41-3031,identico,1,0.4413,"Securities, Commodities, and Financial Services Sales Agents"
+3312,13-2071,13-2071,identico,1,0.2341,Credit Counselors
+3312,13-2072,13-2072,identico,1,0.1857,Loan Officers
+3313,43-3031,43-3031,identico,1,0.3104,"Bookkeeping, Accounting, and Auditing Clerks"
+3314,15-2091,15-2099,manual,1,0.4793,"Mathematical Science Occupations, All Other"
+3314,15-2099,15-2051,manual,2,0.4605,Data Scientists
+3314,15-2099,15-2099,manual,2,0.4793,"Mathematical Science Occupations, All Other"
+3314,19-4061,19-4061,identico,1,0.4393,Social Science Research Assistants
+3314,43-9111,43-9111,identico,1,0.5099,Statistical Assistants
+3315,13-1031,13-1031,identico,1,0.0818,"Claims Adjusters, Examiners, and Investigators"
+3315,13-1032,13-1032,identico,1,0,"Insurance Appraisers, Auto Damage"
+3315,13-2021,NA,sin_dato,0,NA,NA
+3321,13-2053,13-2053,identico,1,0.0625,Insurance Underwriters
+3321,41-1012,41-1012,identico,1,0.2295,First-Line Supervisors of Non-Retail Sales Workers
+3321,41-3021,41-3021,identico,1,0.3188,Insurance Sales Agents
+3322,41-1012,41-1012,identico,1,0.2295,First-Line Supervisors of Non-Retail Sales Workers
+3322,41-3099,NA,sin_dato,0,NA,NA
+3322,41-4011,41-4011,identico,1,0.2706,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products"
+3322,41-4012,41-4012,identico,1,0.6279,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products"
+3323,13-1021,NA,sin_dato,0,NA,NA
+3323,13-1022,NA,sin_dato,0,NA,NA
+3323,13-1023,NA,sin_dato,0,NA,NA
+3324,41-1012,41-1012,identico,1,0.2295,First-Line Supervisors of Non-Retail Sales Workers
+3324,41-3031,41-3031,identico,1,0.4413,"Securities, Commodities, and Financial Services Sales Agents"
+3324,43-5011,43-5011,identico,1,0.0165,Cargo and Freight Agents
+3331,43-5011,43-5011,identico,1,0.0165,Cargo and Freight Agents
+3331,43-5071,43-5071,identico,1,0,"Shipping, Receiving, and Inventory Clerks"
+3332,13-1121,13-1121,identico,1,0.1023,"Meeting, Convention, and Event Planners"
+3333,13-1071,13-1071,identico,1,0.4034,Human Resources Specialists
+3333,13-1074,13-1074,identico,1,0,Farm Labor Contractors
+3334,11-9141,11-9141,identico,1,0.1653,"Property, Real Estate, and Community Association Managers"
+3334,41-1012,41-1012,identico,1,0.2295,First-Line Supervisors of Non-Retail Sales Workers
+3334,41-9021,41-9021,identico,1,0.2609,Real Estate Brokers
+3334,41-9022,41-9022,identico,1,0.2828,Real Estate Sales Agents
+3339,13-1011,13-1011,identico,1,0.118,"Agents and Business Managers of Artists, Performers, and Athletes"
+3339,13-1051,13-1051,identico,1,0,Cost Estimators
+3339,13-1199,13-1199,identico,1,0.1846,"Business Operations Specialists, All Other"
+3339,13-2099,13-2099,manual,1,0.2202,"Financial Specialists, All Other"
+3339,41-1012,41-1012,identico,1,0.2295,First-Line Supervisors of Non-Retail Sales Workers
+3339,41-3011,41-3011,identico,1,0.1482,Advertising Sales Agents
+3339,41-3041,41-3041,identico,1,0.4054,Travel Agents
+3339,41-9099,41-9091,manual,1,0.1758,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers"
+3341,43-1011,43-1011,identico,1,0.1856,First-Line Supervisors of Office and Administrative Support Workers
+3342,43-6012,43-6012,identico,1,0,Legal Secretaries and Administrative Assistants
+3343,23-2091,23-2093,grupo_amplio,1,0.0216,"Title Examiners, Abstractors, and Searchers"
+3343,43-6011,43-6011,manual,1,0.2336,Executive Secretaries and Executive Administrative Assistants
+3344,31-9094,31-9094,identico,1,0.6365,Medical Transcriptionists
+3344,43-6013,43-6013,identico,1,0.3623,Medical Secretaries and Administrative Assistants
+3351,13-1041,13-1041,identico,1,0.1211,Compliance Officers
+3351,33-1012,33-1012,identico,1,0,First-Line Supervisors of Police and Detectives
+3351,33-3051,33-3051,identico,1,0.1234,Police and Sheriff's Patrol Officers
+3352,13-2081,13-2081,identico,1,0.0275,"Tax Examiners and Collectors, and Revenue Agents"
+3353,13-1041,13-1041,identico,1,0.1211,Compliance Officers
+3353,43-4061,43-4061,identico,1,0.0597,"Eligibility Interviewers, Government Programs"
+3354,13-1041,13-1041,identico,1,0.1211,Compliance Officers
+3354,43-4031,43-4031,identico,1,0.102,"Court, Municipal, and License Clerks"
+3355,33-1012,33-1012,identico,1,0,First-Line Supervisors of Police and Detectives
+3355,33-3021,33-3021,identico,1,0.0374,Detectives and Criminal Investigators
+3359,45-2011,45-2011,identico,1,0,Agricultural Inspectors
+3411,23-1012,23-1012,identico,1,0.1704,Judicial Law Clerks
+3411,23-2011,23-2011,identico,1,0.2927,Paralegals and Legal Assistants
+3411,23-2093,23-2093,identico,1,0.0216,"Title Examiners, Abstractors, and Searchers"
+3411,23-2099,23-2093,grupo_amplio,1,0.0216,"Title Examiners, Abstractors, and Searchers"
+3411,33-3011,33-3011,identico,1,0,Bailiffs
+3411,33-9021,33-9021,identico,1,0,Private Detectives and Investigators
+3411,33-9031,33-9031,identico,1,0,Gambling Surveillance Officers and Gambling Investigators
+3412,21-1093,21-1093,identico,1,0,Social and Human Service Assistants
+3413,21-2099,NA,sin_dato,0,NA,NA
+3421,27-2021,27-2021,identico,1,0,Athletes and Sports Competitors
+3422,25-3021,25-3021,identico,1,0.0662,Self-Enrichment Teachers
+3422,27-2022,27-2022,identico,1,0,Coaches and Scouts
+3422,27-2023,27-2023,identico,1,0,"Umpires, Referees, and Other Sports Officials"
+3423,25-3021,25-3021,identico,1,0.0662,Self-Enrichment Teachers
+3423,29-9091,29-9091,identico,1,0.0531,Athletic Trainers
+3423,39-1021,39-1022,grupo_amplio,1,0.0407,First-Line Supervisors of Personal Service Workers
+3423,39-9031,39-9031,identico,1,0,Exercise Trainers and Group Fitness Instructors
+3431,27-4021,27-4021,identico,1,0.195,Photographers
+3432,27-1025,27-1025,identico,1,0,Interior Designers
+3432,27-1026,27-1026,identico,1,0,Merchandise Displayers and Window Trimmers
+3432,27-1027,27-1027,identico,1,0,Set and Exhibit Designers
+3433,25-4013,25-4013,identico,1,0,Museum Technicians and Conservators
+3433,25-4031,25-4031,identico,1,0.054,Library Technicians
+3433,27-1012,27-1012,identico,1,0.053900000000000003,Craft Artists
+3434,35-1011,35-1011,identico,1,0,Chefs and Head Cooks
+3434,35-1012,35-1012,identico,1,0.0564,First-Line Supervisors of Food Preparation and Serving Workers
+3435,27-1019,27-1011,grupo_amplio,4,0.2098,Art Directors
+3435,27-1019,27-1012,grupo_amplio,4,0.053900000000000003,Craft Artists
+3435,27-1019,27-1013,grupo_amplio,4,0.3565,"Fine Artists, Including Painters, Sculptors, and Illustrators"
+3435,27-1019,27-1014,grupo_amplio,4,0.3571,Special Effects Artists and Animators
+3435,27-2099,27-2011,manual,1,0.1011,Actors
+3435,27-3099,27-3043,manual,1,0.2462,Writers and Authors
+3435,27-4099,NA,sin_dato,0,NA,NA
+3435,39-3092,39-3092,identico,1,0,Costume Attendants
+3435,39-3099,39-3091,manual,1,0.0619,Amusement and Recreation Attendants
+3511,43-9011,43-9061,manual,1,0.4504,"Office Clerks, General"
+3512,15-1151,15-1232,manual,1,0.4685,Computer User Support Specialists
+3513,15-1152,15-1231,manual,1,0.2867,Computer Network Support Specialists
+3514,15-1134,15-1254,manual,2,0.4802,Web Developers
+3514,15-1134,15-1255,manual,2,0.249,Web and Digital Interface Designers
+3514,15-1142,15-1244,manual,1,0.3373,Network and Computer Systems Administrators
+3521,27-4011,27-4011,identico,1,0.0173,Audio and Video Technicians
+3521,27-4012,27-4012,identico,1,0.0197,Broadcast Technicians
+3521,27-4013,27-4011,manual,1,0.0173,Audio and Video Technicians
+3521,27-4014,27-4014,identico,1,0,Sound Engineering Technicians
+3521,27-4031,27-4031,identico,1,0.1651,"Camera Operators, Television, Video, and Film"
+3521,27-4099,NA,sin_dato,0,NA,NA
+3522,17-3023,17-3023,identico,1,0.0202,Electrical and Electronic Engineering Technologists and Technicians
+4110,43-3061,43-3061,identico,1,0.2436,Procurement Clerks
+4110,43-9061,43-9061,identico,1,0.4504,"Office Clerks, General"
+4120,43-6014,43-6014,identico,1,0.4528,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+4131,43-9022,43-9022,identico,1,0.2385,Word Processors and Typists
+4132,43-9021,43-9021,identico,1,0.6707,Data Entry Keyers
+4211,43-3071,43-3071,identico,1,0.0231,Tellers
+4211,43-5051,43-5051,identico,1,0,Postal Service Clerks
+4212,39-1011,39-1013,grupo_amplio,2,0,First-Line Supervisors of Gambling Services Workers
+4212,39-1011,39-1014,grupo_amplio,2,0.0443,"First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services"
+4212,39-1012,39-1013,grupo_amplio,2,0,First-Line Supervisors of Gambling Services Workers
+4212,39-1012,39-1014,grupo_amplio,2,0.0443,"First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services"
+4212,39-3011,39-3011,identico,1,0,Gambling Dealers
+4212,39-3012,39-3012,identico,1,0,Gambling and Sports Book Writers and Runners
+4212,39-3019,39-3011,grupo_amplio,2,0,Gambling Dealers
+4212,39-3019,39-3012,grupo_amplio,2,0,Gambling and Sports Book Writers and Runners
+4212,43-3041,43-3041,identico,1,0.0653,Gambling Cage Workers
+4213,41-9099,41-9091,manual,1,0.1758,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers"
+4213,43-3099,NA,sin_dato,0,NA,NA
+4214,13-1131,13-1131,identico,1,0.0466,Fundraisers
+4214,43-3011,43-3011,identico,1,0.2989,Bill and Account Collectors
+4221,41-1012,41-1012,identico,1,0.2295,First-Line Supervisors of Non-Retail Sales Workers
+4221,41-3041,41-3041,identico,1,0.4054,Travel Agents
+4221,43-4181,43-4181,identico,1,0.2467,Reservation and Transportation Ticket Agents and Travel Clerks
+4222,43-4051,43-4051,identico,1,0.7011,Customer Service Representatives
+4222,43-4171,43-4171,identico,1,0.4338,Receptionists and Information Clerks
+4223,43-2011,43-2011,identico,1,0.3863,"Switchboard Operators, Including Answering Service"
+4223,43-2021,43-2021,identico,1,0,Telephone Operators
+4224,39-6012,39-6012,identico,1,0.1875,Concierges
+4224,43-4081,43-4081,identico,1,0.1725,"Hotel, Motel, and Resort Desk Clerks"
+4225,43-4021,43-4021,identico,1,0.2786,Correspondence Clerks
+4225,43-4171,43-4171,identico,1,0.4338,Receptionists and Information Clerks
+4226,43-4171,43-4171,identico,1,0.4338,Receptionists and Information Clerks
+4227,43-4111,43-4111,identico,1,0.3851,"Interviewers, Except Eligibility and Loan"
+4229,43-2099,NA,sin_dato,0,NA,NA
+4229,43-4061,43-4061,identico,1,0.0597,"Eligibility Interviewers, Government Programs"
+4229,43-4199,43-4171,manual,1,0.4338,Receptionists and Information Clerks
+4311,43-3021,43-3021,identico,1,0.1924,Billing and Posting Clerks
+4311,43-3031,43-3031,identico,1,0.3104,"Bookkeeping, Accounting, and Auditing Clerks"
+4312,43-3099,NA,sin_dato,0,NA,NA
+4312,43-4011,43-4011,manual,1,0.1744,Brokerage Clerks
+4312,43-4041,43-4041,identico,1,0.1296,"Credit Authorizers, Checkers, and Clerks"
+4312,43-4131,43-4131,identico,1,0.2022,Loan Interviewers and Clerks
+4312,43-4141,43-4141,identico,1,0,New Accounts Clerks
+4312,43-9041,43-9041,identico,1,0.1467,Insurance Claims and Policy Processing Clerks
+4313,43-3051,43-3051,identico,1,0.0487,Payroll and Timekeeping Clerks
+4321,43-5071,43-5071,identico,1,0,"Shipping, Receiving, and Inventory Clerks"
+4321,43-5081,NA,sin_dato,0,NA,NA
+4321,43-5111,43-5111,identico,1,0,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping"
+4322,43-5061,43-5061,identico,1,0.0934,"Production, Planning, and Expediting Clerks"
+4323,43-5032,43-5032,identico,1,0.2258,"Dispatchers, Except Police, Fire, and Ambulance"
+4411,25-4031,25-4031,identico,1,0.054,Library Technicians
+4411,43-4121,43-4121,identico,1,0.0978,"Library Assistants, Clerical"
+4412,43-5021,43-5021,identico,1,0.0412,Couriers and Messengers
+4412,43-5051,43-5051,identico,1,0,Postal Service Clerks
+4412,43-5052,43-5052,identico,1,0,Postal Service Mail Carriers
+4412,43-5053,43-5053,identico,1,0,"Postal Service Mail Sorters, Processors, and Processing Machine Operators"
+4412,43-9051,43-9051,identico,1,0,"Mail Clerks and Mail Machine Operators, Except Postal Service"
+4413,43-9081,43-9081,identico,1,0.1781,Proofreaders and Copy Markers
+4414,39-1021,39-1022,grupo_amplio,1,0.0407,First-Line Supervisors of Personal Service Workers
+4414,39-9021,NA,sin_dato,0,NA,NA
+4415,43-4071,43-4071,identico,1,0.1568,File Clerks
+4415,43-9071,43-9071,identico,1,0.0239,"Office Machine Operators, Except Computer"
+4416,43-4161,43-4161,identico,1,0.4046,"Human Resources Assistants, Except Payroll and Timekeeping"
+4419,43-4021,43-4021,identico,1,0.2786,Correspondence Clerks
+4419,43-4151,43-4151,identico,1,0.0748,Order Clerks
+4419,43-4199,43-4171,manual,1,0.4338,Receptionists and Information Clerks
+4419,43-9199,43-9061,manual,1,0.4504,"Office Clerks, General"
+5111,53-1031,NA,sin_dato,0,NA,NA
+5111,53-2031,53-2031,identico,1,0.0913,Flight Attendants
+5111,53-6061,53-6061,identico,1,0.1169,Passenger Attendants
+5112,53-1031,NA,sin_dato,0,NA,NA
+5112,53-6061,53-6061,identico,1,0.1169,Passenger Attendants
+5113,39-1021,39-1022,grupo_amplio,1,0.0407,First-Line Supervisors of Personal Service Workers
+5113,39-7011,NA,sin_dato,0,NA,NA
+5113,39-7012,NA,sin_dato,0,NA,NA
+5120,35-1012,35-1012,identico,1,0.0564,First-Line Supervisors of Food Preparation and Serving Workers
+5120,35-2012,35-2012,identico,1,0,"Cooks, Institution and Cafeteria"
+5120,35-2013,35-2013,identico,1,0,"Cooks, Private Household"
+5120,35-2014,35-2014,identico,1,0.0116,"Cooks, Restaurant"
+5120,35-2015,35-2015,identico,1,0,"Cooks, Short Order"
+5120,35-2019,35-2011,grupo_amplio,5,0,"Cooks, Fast Food"
+5120,35-2019,35-2012,grupo_amplio,5,0,"Cooks, Institution and Cafeteria"
+5120,35-2019,35-2013,grupo_amplio,5,0,"Cooks, Private Household"
+5120,35-2019,35-2014,grupo_amplio,5,0.0116,"Cooks, Restaurant"
+5120,35-2019,35-2015,grupo_amplio,5,0,"Cooks, Short Order"
+5131,35-3031,35-3031,identico,1,0,Waiters and Waitresses
+5131,35-3041,35-3041,identico,1,0,"Food Servers, Nonrestaurant"
+5132,35-3011,35-3011,identico,1,0,Bartenders
+5141,39-1021,39-1022,grupo_amplio,1,0.0407,First-Line Supervisors of Personal Service Workers
+5141,39-5011,39-5011,identico,1,0,Barbers
+5141,39-5012,39-5012,identico,1,0.0304,"Hairdressers, Hairstylists, and Cosmetologists"
+5142,39-1021,39-1022,grupo_amplio,1,0.0407,First-Line Supervisors of Personal Service Workers
+5142,39-5012,39-5012,identico,1,0.0304,"Hairdressers, Hairstylists, and Cosmetologists"
+5142,39-5091,39-5091,identico,1,0,"Makeup Artists, Theatrical and Performance"
+5142,39-5092,39-5092,identico,1,0,Manicurists and Pedicurists
+5142,39-5093,39-5093,identico,1,0,Shampooers
+5142,39-5094,39-5094,identico,1,0,Skincare Specialists
+5151,37-1011,37-1011,identico,1,0.0436,First-Line Supervisors of Housekeeping and Janitorial Workers
+5152,37-1011,37-1011,identico,1,0.0436,First-Line Supervisors of Housekeeping and Janitorial Workers
+5152,39-9099,39-9041,manual,1,0.067,Residential Advisors
+5153,37-2011,37-2011,identico,1,0,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners"
+5161,27-2099,27-2011,manual,1,0.1011,Actors
+5162,39-1021,39-1022,grupo_amplio,1,0.0407,First-Line Supervisors of Personal Service Workers
+5162,39-9021,NA,sin_dato,0,NA,NA
+5162,39-9099,39-9041,manual,1,0.067,Residential Advisors
+5163,39-4011,39-4011,identico,1,0,Embalmers
+5163,39-4021,39-4021,manual,1,0,Funeral Attendants
+5163,39-4031,39-4031,identico,1,0,"Morticians, Undertakers, and Funeral Arrangers"
+5164,31-9096,31-9096,identico,1,0.0179,Veterinary Assistants and Laboratory Animal Caretakers
+5164,39-1021,39-1022,grupo_amplio,1,0.0407,First-Line Supervisors of Personal Service Workers
+5164,39-2011,39-2011,identico,1,0,Animal Trainers
+5164,39-2021,39-2021,identico,1,0,Animal Caretakers
+5165,25-3021,25-3021,identico,1,0.0662,Self-Enrichment Teachers
+5169,35-9031,35-9031,identico,1,0.0734,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop"
+5169,39-1021,39-1022,grupo_amplio,1,0.0407,First-Line Supervisors of Personal Service Workers
+5169,39-9032,39-9032,identico,1,0,Recreation Workers
+5169,39-9041,39-9041,identico,1,0.067,Residential Advisors
+5169,39-9099,39-9041,manual,1,0.067,Residential Advisors
+5211,41-9091,41-9091,identico,1,0.1758,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers"
+5212,35-3041,35-3041,identico,1,0,"Food Servers, Nonrestaurant"
+5212,41-9091,41-9091,identico,1,0.1758,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers"
+5221,11-1021,11-1021,identico,1,0.1378,General and Operations Managers
+5222,41-1011,41-1011,identico,1,0.2627,First-Line Supervisors of Retail Sales Workers
+5223,41-2022,41-2022,identico,1,0,Parts Salespersons
+5223,41-2031,41-2031,identico,1,0.3222,Retail Salespersons
+5230,41-2011,41-2011,identico,1,0.0846,Cashiers
+5230,41-2012,41-2012,identico,1,0,Gambling Change Persons and Booth Cashiers
+5241,41-9012,41-9012,identico,1,0,Models
+5242,41-9011,41-9011,identico,1,0.0788,Demonstrators and Product Promoters
+5243,41-9091,41-9091,identico,1,0.1758,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers"
+5244,41-9041,41-9041,identico,1,0.2852,Telemarketers
+5245,53-1031,NA,sin_dato,0,NA,NA
+5245,53-6031,53-6031,identico,1,0,Automotive and Watercraft Service Attendants
+5246,35-3021,35-3023,manual,1,0,Fast Food and Counter Workers
+5246,35-3022,35-3023,manual,1,0,Fast Food and Counter Workers
+5246,35-9011,35-9011,identico,1,0,Dining Room and Cafeteria Attendants and Bartender Helpers
+5249,41-2021,41-2021,identico,1,0.2048,Counter and Rental Clerks
+5249,41-9099,41-9091,manual,1,0.1758,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers"
+5311,39-1021,39-1022,grupo_amplio,1,0.0407,First-Line Supervisors of Personal Service Workers
+5311,39-9011,39-9011,identico,1,0.0122,Childcare Workers
+5312,25-9041,25-9044,grupo_amplio,1,0.1002,"Teaching Assistants, Postsecondary"
+5321,31-1013,31-1133,manual,1,0,Psychiatric Aides
+5321,31-1014,31-1131,manual,1,0,Nursing Assistants
+5322,31-1011,NA,sin_dato,0,NA,NA
+5322,39-1021,39-1022,grupo_amplio,1,0.0407,First-Line Supervisors of Personal Service Workers
+5322,39-9021,NA,sin_dato,0,NA,NA
+5329,31-1015,31-1132,manual,1,0,Orderlies
+5329,31-2012,31-2012,identico,1,0.0661,Occupational Therapy Aides
+5329,31-2022,31-2022,identico,1,0,Physical Therapist Aides
+5329,31-9091,31-9091,identico,1,0,Dental Assistants
+5329,31-9093,31-9093,identico,1,0,Medical Equipment Preparers
+5329,31-9095,31-9095,identico,1,0.022,Pharmacy Aides
+5329,31-9097,31-9097,identico,1,0,Phlebotomists
+5329,31-9099,31-9099,identico,1,0,"Healthcare Support Workers, All Other"
+5411,33-1021,33-1021,identico,1,0,First-Line Supervisors of Firefighting and Prevention Workers
+5411,33-2011,33-2011,identico,1,0,Firefighters
+5412,33-1012,33-1012,identico,1,0,First-Line Supervisors of Police and Detectives
+5412,33-3051,33-3051,identico,1,0.1234,Police and Sheriff's Patrol Officers
+5412,33-3052,33-3052,identico,1,0,Transit and Railroad Police
+5413,33-1011,33-1011,identico,1,0.0315,First-Line Supervisors of Correctional Officers
+5413,33-3012,33-3012,identico,1,0,Correctional Officers and Jailers
+5414,33-1099,NA,sin_dato,0,NA,NA
+5414,33-9031,33-9031,identico,1,0,Gambling Surveillance Officers and Gambling Investigators
+5414,33-9032,33-9032,identico,1,0,Security Guards
+5414,33-9093,33-9093,identico,1,0,Transportation Security Screeners
+5419,33-1099,NA,sin_dato,0,NA,NA
+5419,33-3031,33-3031,identico,1,0,Fish and Game Wardens
+5419,33-3041,33-3041,identico,1,0,Parking Enforcement Workers
+5419,33-9011,33-9011,identico,1,0,Animal Control Workers
+5419,33-9091,33-9091,identico,1,0,Crossing Guards and Flaggers
+5419,33-9092,33-9092,identico,1,0,"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers"
+5419,33-9099,33-9099,identico,1,0.0571,"Protective Service Workers, All Other"
+5419,43-5031,43-5031,identico,1,0.0465,Public Safety Telecommunicators
+6111,45-1011,45-1011,identico,1,0,"First-Line Supervisors of Farming, Fishing, and Forestry Workers"
+6111,45-2091,45-2091,identico,1,0,Agricultural Equipment Operators
+6112,45-1011,45-1011,identico,1,0,"First-Line Supervisors of Farming, Fishing, and Forestry Workers"
+6112,45-2091,45-2091,identico,1,0,Agricultural Equipment Operators
+6113,37-1012,37-1012,identico,1,0.1083,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers"
+6113,37-3013,37-3013,identico,1,0,Tree Trimmers and Pruners
+6113,45-2091,45-2091,identico,1,0,Agricultural Equipment Operators
+6114,45-1011,45-1011,identico,1,0,"First-Line Supervisors of Farming, Fishing, and Forestry Workers"
+6114,45-2091,45-2091,identico,1,0,Agricultural Equipment Operators
+6121,45-1011,45-1011,identico,1,0,"First-Line Supervisors of Farming, Fishing, and Forestry Workers"
+6121,45-2021,45-2021,identico,1,0,Animal Breeders
+6122,45-1011,45-1011,identico,1,0,"First-Line Supervisors of Farming, Fishing, and Forestry Workers"
+6122,45-2021,45-2021,identico,1,0,Animal Breeders
+6123,45-1011,45-1011,identico,1,0,"First-Line Supervisors of Farming, Fishing, and Forestry Workers"
+6123,45-2021,45-2021,identico,1,0,Animal Breeders
+6129,45-1011,45-1011,identico,1,0,"First-Line Supervisors of Farming, Fishing, and Forestry Workers"
+6129,45-2021,45-2021,identico,1,0,Animal Breeders
+6130,45-1011,45-1011,identico,1,0,"First-Line Supervisors of Farming, Fishing, and Forestry Workers"
+6130,45-2021,45-2021,identico,1,0,Animal Breeders
+6130,45-2091,45-2091,identico,1,0,Agricultural Equipment Operators
+6210,45-1011,45-1011,identico,1,0,"First-Line Supervisors of Farming, Fishing, and Forestry Workers"
+6210,45-4011,45-4011,identico,1,0,Forest and Conservation Workers
+6210,45-4021,45-4021,identico,1,0,Fallers
+6210,45-4022,45-4022,identico,1,0,Logging Equipment Operators
+6210,45-4023,45-4023,identico,1,0,Log Graders and Scalers
+6210,45-4029,45-4021,grupo_amplio,3,0,Fallers
+6210,45-4029,45-4022,grupo_amplio,3,0,Logging Equipment Operators
+6210,45-4029,45-4023,grupo_amplio,3,0,Log Graders and Scalers
+6221,45-1011,45-1011,identico,1,0,"First-Line Supervisors of Farming, Fishing, and Forestry Workers"
+6221,45-2021,45-2021,identico,1,0,Animal Breeders
+6222,45-1011,45-1011,identico,1,0,"First-Line Supervisors of Farming, Fishing, and Forestry Workers"
+6222,45-3011,NA,sin_dato,0,NA,NA
+6223,45-1011,45-1011,identico,1,0,"First-Line Supervisors of Farming, Fishing, and Forestry Workers"
+6223,45-3011,NA,sin_dato,0,NA,NA
+6224,45-1011,45-1011,identico,1,0,"First-Line Supervisors of Farming, Fishing, and Forestry Workers"
+6224,45-3021,NA,sin_dato,0,NA,NA
+6310,45-2092,45-2092,identico,1,0.0203,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse"
+6320,45-2093,45-2093,identico,1,0,"Farmworkers, Farm, Ranch, and Aquacultural Animals"
+6330,45-2092,45-2092,identico,1,0.0203,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse"
+6330,45-2093,45-2093,identico,1,0,"Farmworkers, Farm, Ranch, and Aquacultural Animals"
+6340,45-3011,NA,sin_dato,0,NA,NA
+6340,45-3021,NA,sin_dato,0,NA,NA
+7111,11-9021,11-9021,identico,1,0.1186,Construction Managers
+7112,47-2021,47-2021,identico,1,0,Brickmasons and Blockmasons
+7112,49-9045,49-9045,identico,1,0,"Refractory Materials Repairers, Except Brickmasons"
+7113,47-2022,47-2022,identico,1,0,Stonemasons
+7113,47-4091,NA,sin_dato,0,NA,NA
+7114,47-2051,47-2051,identico,1,0,Cement Masons and Concrete Finishers
+7114,47-2053,47-2053,identico,1,0,Terrazzo Workers and Finishers
+7114,47-4091,NA,sin_dato,0,NA,NA
+7115,47-2031,47-2031,identico,1,0,Carpenters
+7119,47-2231,47-2231,identico,1,0,Solar Photovoltaic Installers
+7119,47-4031,47-4031,identico,1,0,Fence Erectors
+7119,47-4041,47-4041,identico,1,0,Hazardous Materials Removal Workers
+7119,47-4099,NA,sin_dato,0,NA,NA
+7119,49-9095,49-9095,identico,1,0,Manufactured Building and Mobile Home Installers
+7121,47-2181,47-2181,identico,1,0.0157,Roofers
+7122,47-2041,47-2041,identico,1,0,Carpet Installers
+7122,47-2042,47-2042,identico,1,0,"Floor Layers, Except Carpet, Wood, and Hard Tiles"
+7122,47-2043,47-2043,identico,1,0,Floor Sanders and Finishers
+7122,47-2044,47-2044,identico,1,0,Tile and Stone Setters
+7123,47-2081,47-2081,identico,1,0,Drywall and Ceiling Tile Installers
+7123,47-2082,47-2082,identico,1,0,Tapers
+7123,47-2161,47-2161,identico,1,0,Plasterers and Stucco Masons
+7124,47-2131,47-2131,identico,1,0,"Insulation Workers, Floor, Ceiling, and Wall"
+7124,47-2132,47-2132,identico,1,0.0439,"Insulation Workers, Mechanical"
+7125,47-2121,47-2121,identico,1,0,Glaziers
+7126,47-2151,47-2151,identico,1,0,Pipelayers
+7126,47-2152,47-2152,identico,1,0.0116,"Plumbers, Pipefitters, and Steamfitters"
+7127,49-1011,49-1011,identico,1,0.1015,"First-Line Supervisors of Mechanics, Installers, and Repairers"
+7127,49-9021,49-9021,identico,1,0.0191,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers"
+7131,47-2141,47-2141,identico,1,0,"Painters, Construction and Maintenance"
+7131,47-2142,47-2142,identico,1,0,Paperhangers
+7132,51-9121,51-9123,grupo_amplio,2,0,"Painting, Coating, and Decorating Workers"
+7132,51-9121,51-9124,grupo_amplio,2,0,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders"
+7132,51-9122,51-9123,grupo_amplio,2,0,"Painting, Coating, and Decorating Workers"
+7132,51-9122,51-9124,grupo_amplio,2,0,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders"
+7133,37-2019,37-2011,grupo_amplio,2,0,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners"
+7133,37-2019,37-2012,grupo_amplio,2,0,Maids and Housekeeping Cleaners
+7211,51-4071,51-4071,identico,1,0,Foundry Mold and Coremakers
+7211,51-4072,51-4072,identico,1,0,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic"
+7212,51-4121,51-4121,identico,1,0,"Welders, Cutters, Solderers, and Brazers"
+7212,51-4122,51-4122,identico,1,0,"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders"
+7213,47-2011,47-2011,identico,1,0,Boilermakers
+7213,47-2211,47-2211,identico,1,0,Sheet Metal Workers
+7213,51-4192,51-4192,identico,1,0,"Layout Workers, Metal and Plastic"
+7214,47-2171,47-2171,identico,1,0,Reinforcing Iron and Rebar Workers
+7214,47-2221,47-2221,identico,1,0.0491,Structural Iron and Steel Workers
+7214,51-2041,51-2041,identico,1,0,Structural Metal Fabricators and Fitters
+7215,49-9096,49-9096,identico,1,0,Riggers
+7221,51-4022,51-4022,identico,1,0,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic"
+7221,51-4199,51-4191,grupo_amplio,4,0,"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic"
+7221,51-4199,51-4192,grupo_amplio,4,0,"Layout Workers, Metal and Plastic"
+7221,51-4199,51-4193,grupo_amplio,4,0,"Plating Machine Setters, Operators, and Tenders, Metal and Plastic"
+7221,51-4199,51-4194,grupo_amplio,4,0,"Tool Grinders, Filers, and Sharpeners"
+7222,49-9094,49-9094,identico,1,0,Locksmiths and Safe Repairers
+7222,51-4012,51-9162,manual,1,0.1207,Computer Numerically Controlled Tool Programmers
+7222,51-4061,51-4061,identico,1,0,"Model Makers, Metal and Plastic"
+7222,51-4062,51-4062,identico,1,0,"Patternmakers, Metal and Plastic"
+7222,51-4111,51-4111,identico,1,0,Tool and Die Makers
+7222,51-4192,51-4192,identico,1,0,"Layout Workers, Metal and Plastic"
+7223,51-4011,51-9161,manual,1,0.0215,Computer Numerically Controlled Tool Operators
+7223,51-4021,51-4021,identico,1,0,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic"
+7223,51-4022,51-4022,identico,1,0,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic"
+7223,51-4023,51-4023,identico,1,0,"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic"
+7223,51-4031,51-4031,identico,1,0,"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic"
+7223,51-4032,51-4032,identico,1,0,"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic"
+7223,51-4033,51-4033,identico,1,0,"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic"
+7223,51-4034,51-4034,identico,1,0,"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic"
+7223,51-4035,51-4035,identico,1,0,"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic"
+7223,51-4041,51-4041,identico,1,0,Machinists
+7223,51-4081,51-4081,identico,1,0,"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic"
+7223,51-4199,51-4191,grupo_amplio,4,0,"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic"
+7223,51-4199,51-4192,grupo_amplio,4,0,"Layout Workers, Metal and Plastic"
+7223,51-4199,51-4193,grupo_amplio,4,0,"Plating Machine Setters, Operators, and Tenders, Metal and Plastic"
+7223,51-4199,51-4194,grupo_amplio,4,0,"Tool Grinders, Filers, and Sharpeners"
+7224,51-4194,51-4194,identico,1,0,"Tool Grinders, Filers, and Sharpeners"
+7224,51-9022,51-9022,identico,1,0,"Grinding and Polishing Workers, Hand"
+7231,49-1011,49-1011,identico,1,0.1015,"First-Line Supervisors of Mechanics, Installers, and Repairers"
+7231,49-3021,49-3021,identico,1,0,Automotive Body and Related Repairers
+7231,49-3022,49-3022,identico,1,0,Automotive Glass Installers and Repairers
+7231,49-3023,49-3023,identico,1,0,Automotive Service Technicians and Mechanics
+7231,49-3031,49-3031,identico,1,0,Bus and Truck Mechanics and Diesel Engine Specialists
+7231,49-3051,49-3051,identico,1,0,Motorboat Mechanics and Service Technicians
+7231,49-3052,49-3052,identico,1,0,Motorcycle Mechanics
+7231,49-3053,49-3053,identico,1,0,Outdoor Power Equipment and Other Small Engine Mechanics
+7231,49-3092,49-3092,identico,1,0,Recreational Vehicle Service Technicians
+7231,49-3093,49-3093,identico,1,0,Tire Repairers and Changers
+7232,49-1011,49-1011,identico,1,0.1015,"First-Line Supervisors of Mechanics, Installers, and Repairers"
+7232,49-3011,49-3011,identico,1,0,Aircraft Mechanics and Service Technicians
+7233,49-1011,49-1011,identico,1,0.1015,"First-Line Supervisors of Mechanics, Installers, and Repairers"
+7233,49-3041,49-3041,identico,1,0,Farm Equipment Mechanics and Service Technicians
+7233,49-3042,49-3042,identico,1,0,"Mobile Heavy Equipment Mechanics, Except Engines"
+7233,49-3043,49-3043,identico,1,0,Rail Car Repairers
+7233,49-9041,49-9041,identico,1,0.0239,Industrial Machinery Mechanics
+7233,49-9043,49-9043,identico,1,0,"Maintenance Workers, Machinery"
+7233,49-9044,49-9044,identico,1,0,Millwrights
+7233,49-9045,49-9045,identico,1,0,"Refractory Materials Repairers, Except Brickmasons"
+7233,49-9081,49-9081,identico,1,0,Wind Turbine Service Technicians
+7234,49-1011,49-1011,identico,1,0.1015,"First-Line Supervisors of Mechanics, Installers, and Repairers"
+7234,49-3091,49-3091,identico,1,0,Bicycle Repairers
+7311,49-1011,49-1011,identico,1,0.1015,"First-Line Supervisors of Mechanics, Installers, and Repairers"
+7311,49-9061,49-9061,identico,1,0.0412,Camera and Photographic Equipment Repairers
+7311,49-9062,49-9062,identico,1,0,Medical Equipment Repairers
+7311,49-9064,49-9064,identico,1,0,Watch and Clock Repairers
+7311,49-9069,49-9061,grupo_amplio,4,0.0412,Camera and Photographic Equipment Repairers
+7311,49-9069,49-9062,grupo_amplio,4,0,Medical Equipment Repairers
+7311,49-9069,49-9063,grupo_amplio,4,0,Musical Instrument Repairers and Tuners
+7311,49-9069,49-9064,grupo_amplio,4,0,Watch and Clock Repairers
+7312,49-1011,49-1011,identico,1,0.1015,"First-Line Supervisors of Mechanics, Installers, and Repairers"
+7312,49-9063,49-9063,identico,1,0,Musical Instrument Repairers and Tuners
+7313,51-9071,51-9071,identico,1,0,Jewelers and Precious Stone and Metal Workers
+7314,27-1012,27-1012,identico,1,0.053900000000000003,Craft Artists
+7314,51-9195,51-9195,identico,1,0,"Molders, Shapers, and Casters, Except Metal and Plastic"
+7315,51-9022,51-9022,identico,1,0,"Grinding and Polishing Workers, Hand"
+7315,51-9031,51-9031,identico,1,0,"Cutters and Trimmers, Hand"
+7315,51-9195,51-9195,identico,1,0,"Molders, Shapers, and Casters, Except Metal and Plastic"
+7316,51-9123,51-9123,identico,1,0,"Painting, Coating, and Decorating Workers"
+7316,51-9194,51-9194,identico,1,0,Etchers and Engravers
+7317,27-1012,27-1012,identico,1,0.053900000000000003,Craft Artists
+7317,51-7099,NA,sin_dato,0,NA,NA
+7318,51-6041,51-6041,identico,1,0,Shoe and Leather Workers and Repairers
+7319,27-1012,27-1012,identico,1,0.053900000000000003,Craft Artists
+7321,43-9031,43-9031,identico,1,0.464,Desktop Publishers
+7321,51-5111,51-5111,identico,1,0.1018,Prepress Technicians and Workers
+7322,51-5112,51-5112,identico,1,0,Printing Press Operators
+7323,51-5113,51-5113,identico,1,0,Print Binding and Finishing Workers
+7411,47-2111,47-2111,manual,1,0,Electricians
+7411,47-2231,47-2231,identico,1,0,Solar Photovoltaic Installers
+7412,47-4021,47-4021,identico,1,0,Elevator and Escalator Installers and Repairers
+7412,49-1011,49-1011,identico,1,0.1015,"First-Line Supervisors of Mechanics, Installers, and Repairers"
+7412,49-2092,49-2092,identico,1,0,"Electric Motor, Power Tool, and Related Repairers"
+7412,49-2093,49-2093,identico,1,0,"Electrical and Electronics Installers and Repairers, Transportation Equipment"
+7412,49-2094,49-2094,identico,1,0,"Electrical and Electronics Repairers, Commercial and Industrial Equipment"
+7412,49-2095,49-2095,identico,1,0,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay"
+7412,49-2096,49-2096,identico,1,0,"Electronic Equipment Installers and Repairers, Motor Vehicles"
+7412,49-2098,49-2098,identico,1,0.0303,Security and Fire Alarm Systems Installers
+7412,49-3053,49-3053,identico,1,0,Outdoor Power Equipment and Other Small Engine Mechanics
+7412,49-9011,49-9011,identico,1,0,Mechanical Door Repairers
+7412,49-9012,49-9012,identico,1,0,"Control and Valve Installers and Repairers, Except Mechanical Door"
+7412,49-9031,49-9031,identico,1,0,Home Appliance Repairers
+7412,49-9097,49-9097,identico,1,0,Signal and Track Switch Repairers
+7413,49-1011,49-1011,identico,1,0.1015,"First-Line Supervisors of Mechanics, Installers, and Repairers"
+7413,49-9051,49-9051,identico,1,0,Electrical Power-Line Installers and Repairers
+7421,49-1011,49-1011,identico,1,0.1015,"First-Line Supervisors of Mechanics, Installers, and Repairers"
+7421,49-2011,49-2011,manual,1,0.1067,"Computer, Automated Teller, and Office Machine Repairers"
+7421,49-2091,49-2091,identico,1,0,Avionics Technicians
+7421,49-2093,49-2093,identico,1,0,"Electrical and Electronics Installers and Repairers, Transportation Equipment"
+7421,49-2094,49-2094,identico,1,0,"Electrical and Electronics Repairers, Commercial and Industrial Equipment"
+7421,49-2095,49-2095,identico,1,0,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay"
+7421,49-2096,49-2096,identico,1,0,"Electronic Equipment Installers and Repairers, Motor Vehicles"
+7422,49-1011,49-1011,identico,1,0.1015,"First-Line Supervisors of Mechanics, Installers, and Repairers"
+7422,49-2011,49-2011,manual,1,0.1067,"Computer, Automated Teller, and Office Machine Repairers"
+7422,49-2021,49-2021,identico,1,0,"Radio, Cellular, and Tower Equipment Installers and Repairers"
+7422,49-2022,49-2022,identico,1,0.0333,"Telecommunications Equipment Installers and Repairers, Except Line Installers"
+7422,49-2093,49-2093,identico,1,0,"Electrical and Electronics Installers and Repairers, Transportation Equipment"
+7422,49-2097,49-2097,identico,1,0,Audiovisual Equipment Installers and Repairers
+7422,49-9052,49-9052,identico,1,0,Telecommunications Line Installers and Repairers
+7511,51-3021,51-3021,identico,1,0,Butchers and Meat Cutters
+7511,51-3022,51-3022,identico,1,0,"Meat, Poultry, and Fish Cutters and Trimmers"
+7511,51-3023,51-3023,identico,1,0,Slaughterers and Meat Packers
+7511,51-3091,51-3091,identico,1,0,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders"
+7512,51-3011,51-3011,identico,1,0,Bakers
+7513,51-3092,51-3092,identico,1,0,Food Batchmakers
+7513,51-9012,51-9012,identico,1,0,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders"
+7514,51-3093,51-3093,identico,1,0,Food Cooking Machine Operators and Tenders
+7514,51-3099,51-3091,grupo_amplio,3,0,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders"
+7514,51-3099,51-3092,grupo_amplio,3,0,Food Batchmakers
+7514,51-3099,51-3093,grupo_amplio,3,0,Food Cooking Machine Operators and Tenders
+7515,45-2011,45-2011,identico,1,0,Agricultural Inspectors
+7515,45-2041,45-2041,identico,1,0,"Graders and Sorters, Agricultural Products"
+7516,45-2041,45-2041,identico,1,0,"Graders and Sorters, Agricultural Products"
+7516,51-9041,51-9041,identico,1,0,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders"
+7516,51-9195,51-9195,identico,1,0,"Molders, Shapers, and Casters, Except Metal and Plastic"
+7521,51-9051,51-9051,identico,1,0,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders"
+7521,51-9191,51-9191,identico,1,0,Adhesive Bonding Machine Operators and Tenders
+7522,51-7011,51-7011,identico,1,0,Cabinetmakers and Bench Carpenters
+7522,51-7021,51-7021,identico,1,0,Furniture Finishers
+7522,51-7031,51-7031,identico,1,0,"Model Makers, Wood"
+7522,51-7032,51-7032,identico,1,0.0301,"Patternmakers, Wood"
+7523,51-7042,51-7042,identico,1,0,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing"
+7531,51-6052,51-6052,identico,1,0.0342,"Tailors, Dressmakers, and Custom Sewers"
+7532,51-6062,51-6062,identico,1,0.0152,"Textile Cutting Machine Setters, Operators, and Tenders"
+7532,51-6092,51-6092,identico,1,0,Fabric and Apparel Patternmakers
+7532,51-9031,51-9031,identico,1,0,"Cutters and Trimmers, Hand"
+7533,49-9093,49-9099,manual,1,0,"Installation, Maintenance, and Repair Workers, All Other"
+7533,51-6041,51-6041,identico,1,0,Shoe and Leather Workers and Repairers
+7533,51-6051,51-6051,identico,1,0,"Sewers, Hand"
+7534,51-6093,51-6093,identico,1,0,Upholsterers
+7535,45-2041,45-2041,identico,1,0,"Graders and Sorters, Agricultural Products"
+7535,51-6099,51-6091,grupo_amplio,3,0,"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers"
+7535,51-6099,51-6092,grupo_amplio,3,0,Fabric and Apparel Patternmakers
+7535,51-6099,51-6093,grupo_amplio,3,0,Upholsterers
+7536,51-6041,51-6041,identico,1,0,Shoe and Leather Workers and Repairers
+7541,49-9092,49-9092,identico,1,0,Commercial Divers
+7542,47-5031,47-5032,grupo_amplio,1,0,"Explosives Workers, Ordnance Handling Experts, and Blasters"
+7543,51-9061,51-9061,identico,1,0.0324,"Inspectors, Testers, Sorters, Samplers, and Weighers"
+7544,37-1012,37-1012,identico,1,0.1083,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers"
+7544,37-2021,37-2021,identico,1,0.046,Pest Control Workers
+7544,37-3012,37-3012,identico,1,0,"Pesticide Handlers, Sprayers, and Applicators, Vegetation"
+7549,27-1023,27-1023,identico,1,0,Floral Designers
+7549,51-9083,51-9083,identico,1,0,Ophthalmic Laboratory Technicians
+8111,47-5021,47-5022,grupo_amplio,2,0,"Excavating and Loading Machine and Dragline Operators, Surface Mining"
+8111,47-5021,47-5023,grupo_amplio,2,0,"Earth Drillers, Except Oil and Gas"
+8111,47-5041,47-5041,identico,1,0,Continuous Mining Machine Operators
+8111,47-5042,47-5041,grupo_amplio,3,0,Continuous Mining Machine Operators
+8111,47-5042,47-5043,grupo_amplio,3,0,"Roof Bolters, Mining"
+8111,47-5042,47-5044,grupo_amplio,3,0,"Loading and Moving Machine Operators, Underground Mining"
+8111,47-5049,47-5041,grupo_amplio,3,0,Continuous Mining Machine Operators
+8111,47-5049,47-5043,grupo_amplio,3,0,"Roof Bolters, Mining"
+8111,47-5049,47-5044,grupo_amplio,3,0,"Loading and Moving Machine Operators, Underground Mining"
+8111,47-5051,47-5051,identico,1,0,"Rock Splitters, Quarry"
+8111,47-5061,NA,sin_dato,0,NA,NA
+8111,53-7032,53-7031,grupo_amplio,1,0,Dredge Operators
+8111,53-7033,53-7031,grupo_amplio,1,0,Dredge Operators
+8112,51-9021,51-9021,identico,1,0.0425,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders"
+8112,51-9192,51-9192,identico,1,0,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders"
+8113,47-5011,47-5011,identico,1,0,"Derrick Operators, Oil and Gas"
+8113,47-5012,47-5012,identico,1,0,"Rotary Drill Operators, Oil and Gas"
+8113,47-5013,47-5013,identico,1,0,"Service Unit Operators, Oil and Gas"
+8113,47-5021,47-5022,grupo_amplio,2,0,"Excavating and Loading Machine and Dragline Operators, Surface Mining"
+8113,47-5021,47-5023,grupo_amplio,2,0,"Earth Drillers, Except Oil and Gas"
+8113,47-5071,47-5071,identico,1,0,"Roustabouts, Oil and Gas"
+8113,53-7073,53-7073,identico,1,0,Wellhead Pumpers
+8114,51-8099,51-8099,identico,1,0,"Plant and System Operators, All Other"
+8114,51-9021,51-9021,identico,1,0.0425,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders"
+8114,51-9023,51-9023,identico,1,0,"Mixing and Blending Machine Setters, Operators, and Tenders"
+8114,51-9032,51-9032,identico,1,0.0321,"Cutting and Slicing Machine Setters, Operators, and Tenders"
+8121,51-4021,51-4021,identico,1,0,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic"
+8121,51-4023,51-4023,identico,1,0,"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic"
+8121,51-4051,51-4051,identico,1,0,Metal-Refining Furnace Operators and Tenders
+8121,51-4052,51-4052,identico,1,0,"Pourers and Casters, Metal"
+8121,51-4191,51-4191,identico,1,0,"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic"
+8122,51-4193,51-4193,identico,1,0,"Plating Machine Setters, Operators, and Tenders, Metal and Plastic"
+8122,51-9121,51-9123,grupo_amplio,2,0,"Painting, Coating, and Decorating Workers"
+8122,51-9121,51-9124,grupo_amplio,2,0,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders"
+8122,51-9192,51-9192,identico,1,0,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders"
+8131,51-9011,51-9011,identico,1,0,Chemical Equipment Operators and Tenders
+8131,51-9012,51-9012,identico,1,0,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders"
+8131,51-9195,51-9195,identico,1,0,"Molders, Shapers, and Casters, Except Metal and Plastic"
+8132,51-9151,51-9151,identico,1,0.0108,Photographic Process Workers and Processing Machine Operators
+8141,51-9021,51-9021,identico,1,0.0425,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders"
+8141,51-9041,51-9041,identico,1,0,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders"
+8141,51-9051,51-9051,identico,1,0,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders"
+8141,51-9195,51-9195,identico,1,0,"Molders, Shapers, and Casters, Except Metal and Plastic"
+8141,51-9197,51-9197,identico,1,0,Tire Builders
+8142,51-2091,NA,sin_dato,0,NA,NA
+8142,51-4021,51-4021,identico,1,0,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic"
+8142,51-4022,51-4022,identico,1,0,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic"
+8142,51-4023,51-4023,identico,1,0,"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic"
+8142,51-4031,51-4031,identico,1,0,"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic"
+8142,51-4032,51-4032,identico,1,0,"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic"
+8142,51-4033,51-4033,identico,1,0,"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic"
+8142,51-4034,51-4034,identico,1,0,"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic"
+8142,51-4035,51-4035,identico,1,0,"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic"
+8142,51-4072,51-4072,identico,1,0,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic"
+8142,51-4191,51-4191,identico,1,0,"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic"
+8142,51-4193,51-4193,identico,1,0,"Plating Machine Setters, Operators, and Tenders, Metal and Plastic"
+8142,51-4199,51-4191,grupo_amplio,4,0,"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic"
+8142,51-4199,51-4192,grupo_amplio,4,0,"Layout Workers, Metal and Plastic"
+8142,51-4199,51-4193,grupo_amplio,4,0,"Plating Machine Setters, Operators, and Tenders, Metal and Plastic"
+8142,51-4199,51-4194,grupo_amplio,4,0,"Tool Grinders, Filers, and Sharpeners"
+8143,51-9191,51-9191,identico,1,0,Adhesive Bonding Machine Operators and Tenders
+8143,51-9196,51-9196,identico,1,0,"Paper Goods Machine Setters, Operators, and Tenders"
+8151,51-6064,51-6064,identico,1,0,"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders"
+8152,51-6063,51-6063,identico,1,0.032,"Textile Knitting and Weaving Machine Setters, Operators, and Tenders"
+8153,51-6031,51-6031,identico,1,0,Sewing Machine Operators
+8154,51-6061,51-6061,identico,1,0.0211,Textile Bleaching and Dyeing Machine Operators and Tenders
+8155,51-6099,51-6091,grupo_amplio,3,0,"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers"
+8155,51-6099,51-6092,grupo_amplio,3,0,Fabric and Apparel Patternmakers
+8155,51-6099,51-6093,grupo_amplio,3,0,Upholsterers
+8156,51-6042,51-6042,identico,1,0,Shoe Machine Operators and Tenders
+8157,51-6011,51-6011,identico,1,0,Laundry and Dry-Cleaning Workers
+8159,51-6099,51-6091,grupo_amplio,3,0,"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers"
+8159,51-6099,51-6092,grupo_amplio,3,0,Fabric and Apparel Patternmakers
+8159,51-6099,51-6093,grupo_amplio,3,0,Upholsterers
+8160,51-3091,51-3091,identico,1,0,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders"
+8160,51-3092,51-3092,identico,1,0,Food Batchmakers
+8160,51-3093,51-3093,identico,1,0,Food Cooking Machine Operators and Tenders
+8160,51-3099,51-3091,grupo_amplio,3,0,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders"
+8160,51-3099,51-3092,grupo_amplio,3,0,Food Batchmakers
+8160,51-3099,51-3093,grupo_amplio,3,0,Food Cooking Machine Operators and Tenders
+8160,51-9041,51-9041,identico,1,0,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders"
+8160,51-9193,51-9193,identico,1,0,Cooling and Freezing Equipment Operators and Tenders
+8171,51-9192,51-9192,identico,1,0,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders"
+8171,51-9196,51-9196,identico,1,0,"Paper Goods Machine Setters, Operators, and Tenders"
+8172,51-7041,51-7041,identico,1,0,"Sawing Machine Setters, Operators, and Tenders, Wood"
+8181,51-6091,51-6091,identico,1,0,"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers"
+8181,51-9021,51-9021,identico,1,0.0425,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders"
+8181,51-9023,51-9023,identico,1,0,"Mixing and Blending Machine Setters, Operators, and Tenders"
+8181,51-9041,51-9041,identico,1,0,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders"
+8181,51-9051,51-9051,identico,1,0,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders"
+8181,51-9195,51-9195,identico,1,0,"Molders, Shapers, and Casters, Except Metal and Plastic"
+8182,51-8021,51-8021,identico,1,0,Stationary Engineers and Boiler Operators
+8183,51-9111,51-9111,identico,1,0,Packaging and Filling Machine Operators and Tenders
+8189,51-9141,51-9141,identico,1,0,Semiconductor Processing Technicians
+8189,51-9191,51-9191,identico,1,0,Adhesive Bonding Machine Operators and Tenders
+8189,51-9193,51-9193,identico,1,0,Cooling and Freezing Equipment Operators and Tenders
+8189,53-7011,53-7011,identico,1,0,Conveyor Operators and Tenders
+8211,51-2011,51-2011,identico,1,0.0494,"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers"
+8211,51-2031,51-2031,identico,1,0,Engine and Other Machine Assemblers
+8212,51-2021,51-2021,identico,1,0,"Coil Winders, Tapers, and Finishers"
+8212,51-2022,51-2021,grupo_amplio,1,0,"Coil Winders, Tapers, and Finishers"
+8212,51-2023,51-2021,grupo_amplio,1,0,"Coil Winders, Tapers, and Finishers"
+8212,51-2093,NA,sin_dato,0,NA,NA
+8212,51-9194,51-9194,identico,1,0,Etchers and Engravers
+8219,51-2092,NA,sin_dato,0,NA,NA
+8219,51-2099,NA,sin_dato,0,NA,NA
+8311,53-1031,NA,sin_dato,0,NA,NA
+8311,53-4011,53-4011,identico,1,0,Locomotive Engineers
+8311,53-4012,53-4011,grupo_amplio,2,0,Locomotive Engineers
+8311,53-4012,53-4013,grupo_amplio,2,0,"Rail Yard Engineers, Dinkey Operators, and Hostlers"
+8311,53-4013,53-4013,identico,1,0,"Rail Yard Engineers, Dinkey Operators, and Hostlers"
+8311,53-4041,53-4041,identico,1,0,Subway and Streetcar Operators
+8311,53-7111,NA,sin_dato,0,NA,NA
+8312,53-1031,NA,sin_dato,0,NA,NA
+8312,53-4021,53-4022,grupo_amplio,1,0,"Railroad Brake, Signal, and Switch Operators and Locomotive Firers"
+8312,53-4031,53-4031,identico,1,0,Railroad Conductors and Yardmasters
+8312,53-4099,NA,sin_dato,0,NA,NA
+8321,43-5021,43-5021,identico,1,0.0412,Couriers and Messengers
+8321,53-1031,NA,sin_dato,0,NA,NA
+8321,53-3099,NA,sin_dato,0,NA,NA
+8322,53-1031,NA,sin_dato,0,NA,NA
+8322,53-3011,53-3011,identico,1,0,"Ambulance Drivers and Attendants, Except Emergency Medical Technicians"
+8322,53-3031,53-3031,identico,1,0.0281,Driver/Sales Workers
+8322,53-3033,53-3033,identico,1,0,Light Truck Drivers
+8322,53-3041,53-3054,manual,2,0,Taxi Drivers
+8322,53-3041,53-3053,manual,2,0,Shuttle Drivers and Chauffeurs
+8331,53-1031,NA,sin_dato,0,NA,NA
+8331,53-3021,53-3052,manual,1,0,"Bus Drivers, Transit and Intercity"
+8331,53-3022,53-3051,manual,1,0,"Bus Drivers, School"
+8331,53-4041,53-4041,identico,1,0,Subway and Streetcar Operators
+8332,53-1031,NA,sin_dato,0,NA,NA
+8332,53-3032,53-3032,identico,1,0,Heavy and Tractor-Trailer Truck Drivers
+8341,45-2091,45-2091,identico,1,0,Agricultural Equipment Operators
+8341,45-4022,45-4022,identico,1,0,Logging Equipment Operators
+8342,47-2071,47-2071,identico,1,0,"Paving, Surfacing, and Tamping Equipment Operators"
+8342,47-2072,47-2072,identico,1,0,Pile Driver Operators
+8342,47-2073,47-2073,identico,1,0,Operating Engineers and Other Construction Equipment Operators
+8342,53-7031,53-7031,identico,1,0,Dredge Operators
+8342,53-7032,53-7031,grupo_amplio,1,0,Dredge Operators
+8343,39-3091,39-3091,identico,1,0.0619,Amusement and Recreation Attendants
+8343,53-1031,NA,sin_dato,0,NA,NA
+8343,53-6011,53-6011,identico,1,0,Bridge and Lock Tenders
+8343,53-7021,53-7021,identico,1,0,Crane and Tower Operators
+8343,53-7041,53-7041,identico,1,0,Hoist and Winch Operators
+8344,53-1031,NA,sin_dato,0,NA,NA
+8344,53-7051,53-7051,identico,1,0,Industrial Truck and Tractor Operators
+8350,53-5011,53-5011,identico,1,0,Sailors and Marine Oilers
+8350,53-5022,53-5022,identico,1,0,Motorboat Operators
+9111,37-2012,37-2012,identico,1,0,Maids and Housekeeping Cleaners
+9112,37-2011,37-2011,identico,1,0,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners"
+9112,37-2012,37-2012,identico,1,0,Maids and Housekeeping Cleaners
+9112,53-7061,53-7061,identico,1,0,Cleaners of Vehicles and Equipment
+9121,51-6021,51-6021,manual,1,0,"Pressers, Textile, Garment, and Related Materials"
+9122,53-7061,53-7061,identico,1,0,Cleaners of Vehicles and Equipment
+9123,37-2011,37-2011,identico,1,0,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners"
+9129,37-2019,37-2011,grupo_amplio,2,0,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners"
+9129,37-2019,37-2012,grupo_amplio,2,0,Maids and Housekeeping Cleaners
+9129,47-4071,47-4071,identico,1,0,Septic Tank Servicers and Sewer Pipe Cleaners
+9211,45-2092,45-2092,identico,1,0.0203,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse"
+9211,45-2099,45-2091,grupo_amplio,3,0,Agricultural Equipment Operators
+9211,45-2099,45-2092,grupo_amplio,3,0.0203,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse"
+9211,45-2099,45-2093,grupo_amplio,3,0,"Farmworkers, Farm, Ranch, and Aquacultural Animals"
+9212,45-2093,45-2093,identico,1,0,"Farmworkers, Farm, Ranch, and Aquacultural Animals"
+9212,45-2099,45-2091,grupo_amplio,3,0,Agricultural Equipment Operators
+9212,45-2099,45-2092,grupo_amplio,3,0.0203,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse"
+9212,45-2099,45-2093,grupo_amplio,3,0,"Farmworkers, Farm, Ranch, and Aquacultural Animals"
+9213,45-2092,45-2092,identico,1,0.0203,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse"
+9213,45-2093,45-2093,identico,1,0,"Farmworkers, Farm, Ranch, and Aquacultural Animals"
+9213,45-2099,45-2091,grupo_amplio,3,0,Agricultural Equipment Operators
+9213,45-2099,45-2092,grupo_amplio,3,0.0203,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse"
+9213,45-2099,45-2093,grupo_amplio,3,0,"Farmworkers, Farm, Ranch, and Aquacultural Animals"
+9214,37-3011,37-3011,identico,1,0,Landscaping and Groundskeeping Workers
+9214,37-3019,37-3011,grupo_amplio,3,0,Landscaping and Groundskeeping Workers
+9214,37-3019,37-3012,grupo_amplio,3,0,"Pesticide Handlers, Sprayers, and Applicators, Vegetation"
+9214,37-3019,37-3013,grupo_amplio,3,0,Tree Trimmers and Pruners
+9214,45-2092,45-2092,identico,1,0.0203,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse"
+9215,45-4011,45-4011,identico,1,0,Forest and Conservation Workers
+9215,45-4029,45-4021,grupo_amplio,3,0,Fallers
+9215,45-4029,45-4022,grupo_amplio,3,0,Logging Equipment Operators
+9215,45-4029,45-4023,grupo_amplio,3,0,Log Graders and Scalers
+9216,45-2093,45-2093,identico,1,0,"Farmworkers, Farm, Ranch, and Aquacultural Animals"
+9216,45-3011,NA,sin_dato,0,NA,NA
+9311,47-5081,47-5081,identico,1,0,Helpers--Extraction Workers
+9311,47-5099,NA,sin_dato,0,NA,NA
+9312,47-3019,47-3011,grupo_amplio,6,0,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters"
+9312,47-3019,47-3012,grupo_amplio,6,0,Helpers--Carpenters
+9312,47-3019,47-3013,grupo_amplio,6,0,Helpers--Electricians
+9312,47-3019,47-3014,grupo_amplio,6,0,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons"
+9312,47-3019,47-3015,grupo_amplio,6,0,"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters"
+9312,47-3019,47-3016,grupo_amplio,6,0,Helpers--Roofers
+9312,47-4051,47-4051,identico,1,0,Highway Maintenance Workers
+9312,47-4061,47-4061,identico,1,0,Rail-Track Laying and Maintenance Equipment Operators
+9313,47-2061,47-2061,identico,1,0.0281,Construction Laborers
+9313,47-3011,47-3011,identico,1,0,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters"
+9313,47-3012,47-3012,identico,1,0,Helpers--Carpenters
+9313,47-3013,47-3013,identico,1,0,Helpers--Electricians
+9313,47-3014,47-3014,identico,1,0,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons"
+9313,47-3015,47-3015,identico,1,0,"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters"
+9313,47-3016,47-3016,identico,1,0,Helpers--Roofers
+9313,47-3019,47-3011,grupo_amplio,6,0,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters"
+9313,47-3019,47-3012,grupo_amplio,6,0,Helpers--Carpenters
+9313,47-3019,47-3013,grupo_amplio,6,0,Helpers--Electricians
+9313,47-3019,47-3014,grupo_amplio,6,0,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons"
+9313,47-3019,47-3015,grupo_amplio,6,0,"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters"
+9313,47-3019,47-3016,grupo_amplio,6,0,Helpers--Roofers
+9321,53-7064,53-7064,identico,1,0,"Packers and Packagers, Hand"
+9329,51-9198,51-9198,identico,1,0.0393,Helpers--Production Workers
+9329,51-9199,51-9198,manual,1,0.0393,Helpers--Production Workers
+9329,53-7062,53-7062,identico,1,0,"Laborers and Freight, Stock, and Material Movers, Hand"
+9329,53-7063,53-7063,identico,1,0,Machine Feeders and Offbearers
+9331,43-5021,43-5021,identico,1,0.0412,Couriers and Messengers
+9331,53-6099,NA,sin_dato,0,NA,NA
+9331,53-7199,53-7062,manual,1,0,"Laborers and Freight, Stock, and Material Movers, Hand"
+9332,53-6099,NA,sin_dato,0,NA,NA
+9332,53-7199,53-7062,manual,1,0,"Laborers and Freight, Stock, and Material Movers, Hand"
+9333,53-1011,NA,sin_dato,0,NA,NA
+9333,53-1021,NA,sin_dato,0,NA,NA
+9333,53-7062,53-7062,identico,1,0,"Laborers and Freight, Stock, and Material Movers, Hand"
+9333,53-7121,53-7121,identico,1,0,"Tank Car, Truck, and Ship Loaders"
+9334,43-5081,NA,sin_dato,0,NA,NA
+9411,35-2011,35-2011,identico,1,0,"Cooks, Fast Food"
+9411,35-2015,35-2015,identico,1,0,"Cooks, Short Order"
+9412,35-2021,35-2021,identico,1,0,Food Preparation Workers
+9412,35-9011,35-9011,identico,1,0,Dining Room and Cafeteria Attendants and Bartender Helpers
+9412,35-9021,35-9021,identico,1,0,Dishwashers
+9412,35-9099,NA,sin_dato,0,NA,NA
+9510,39-9099,39-9041,manual,1,0.067,Residential Advisors
+9520,41-9091,41-9091,identico,1,0.1758,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers"
+9611,53-1031,NA,sin_dato,0,NA,NA
+9611,53-7081,53-7081,identico,1,0,Refuse and Recyclable Material Collectors
+9612,53-7081,53-7081,identico,1,0,Refuse and Recyclable Material Collectors
+9613,37-3019,37-3011,grupo_amplio,3,0,Landscaping and Groundskeeping Workers
+9613,37-3019,37-3012,grupo_amplio,3,0,"Pesticide Handlers, Sprayers, and Applicators, Vegetation"
+9613,37-3019,37-3013,grupo_amplio,3,0,Tree Trimmers and Pruners
+9621,39-6011,39-6011,identico,1,0.073,Baggage Porters and Bellhops
+9621,43-5021,43-5021,identico,1,0.0412,Couriers and Messengers
+9622,37-3019,37-3011,grupo_amplio,3,0,Landscaping and Groundskeeping Workers
+9622,37-3019,37-3012,grupo_amplio,3,0,"Pesticide Handlers, Sprayers, and Applicators, Vegetation"
+9622,37-3019,37-3013,grupo_amplio,3,0,Tree Trimmers and Pruners
+9622,49-9071,49-9071,identico,1,0,"Maintenance and Repair Workers, General"
+9622,49-9098,49-9098,identico,1,0,"Helpers--Installation, Maintenance, and Repair Workers"
+9622,49-9099,49-9099,identico,1,0,"Installation, Maintenance, and Repair Workers, All Other"
+9623,43-5041,43-5041,identico,1,0,"Meter Readers, Utilities"
+9623,49-9091,49-9091,identico,1,0,"Coin, Vending, and Amusement Machine Servicers and Repairers"
+9624,53-7062,53-7062,identico,1,0,"Laborers and Freight, Stock, and Material Movers, Hand"
+9629,39-3021,39-3021,identico,1,0,Motion Picture Projectionists
+9629,39-3031,39-3031,identico,1,0,"Ushers, Lobby Attendants, and Ticket Takers"
+9629,39-3091,39-3091,identico,1,0.0619,Amusement and Recreation Attendants
+9629,39-3093,39-3093,identico,1,0,"Locker Room, Coatroom, and Dressing Room Attendants"
+9629,53-6021,53-6021,identico,1,0,Parking Attendants
